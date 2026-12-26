@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const {pathToFileURL} = require('node:url');
 (async()=>{
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({channel:'chrome'});
   try {
     const page = await browser.newPage({viewport:{width:1200,height:960},deviceScaleFactor:1.5});
     const errors=[];
