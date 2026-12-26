@@ -1,0 +1,2689 @@
+month,employee,dept,name,fte
+2024-12,E001,D2,Engineering,1.0
+2024-12,E002,D2,Engineering,1.0
+2024-12,E003,D6,Research,1.0
+2024-12,E004,D1,Arts & Sciences,1.0
+2024-12,E005,D3,Student Affairs,1.0
+2024-12,E006,D2,Engineering,0.75
+2024-12,E007,D3,Student Affairs,1.0
+2024-12,E008,D4,Libraries,1.0
+2024-12,E009,D2,Engineering,1.0
+2024-12,E010,D5,Finance,0.75
+2024-12,E011,D2,Engineering,1.0
+2024-12,E012,D5,Finance,1.0
+2024-12,E013,D6,Research,1.0
+2024-12,E014,D1,Arts & Sciences,1.0
+2024-12,E015,D6,Research,1.0
+2024-12,E016,D1,Arts & Sciences,1.0
+2024-12,E017,D3,Student Affairs,1.0
+2024-12,E018,D5,Finance,1.0
+2024-12,E019,D6,Research,1.0
+2024-12,E020,D5,Finance,0.75
+2024-12,E021,D3,Student Affairs,1.0
+2024-12,E022,D6,Research,1.0
+2024-12,E023,D5,Finance,1.0
+2024-12,E024,D6,Research,1.0
+2024-12,E025,D1,Arts & Sciences,1.0
+2024-12,E026,D5,Finance,1.0
+2024-12,E027,D2,Engineering,1.0
+2024-12,E028,D3,Student Affairs,1.0
+2024-12,E029,D3,Student Affairs,1.0
+2024-12,E030,D4,Libraries,1.0
+2024-12,E031,D1,Arts & Sciences,0.75
+2024-12,E032,D4,Libraries,1.0
+2024-12,E033,D1,Arts & Sciences,1.0
+2024-12,E034,D6,Research,0.5
+2024-12,E035,D1,Arts & Sciences,1.0
+2024-12,E036,D1,Arts & Sciences,1.0
+2024-12,E037,D3,Student Affairs,1.0
+2024-12,E038,D3,Student Affairs,1.0
+2024-12,E039,D1,Arts & Sciences,1.0
+2024-12,E040,D5,Finance,0.75
+2024-12,E041,D1,Arts & Sciences,1.0
+2024-12,E042,D1,Arts & Sciences,0.5
+2024-12,E043,D3,Student Affairs,1.0
+2024-12,E044,D4,Libraries,1.0
+2024-12,E045,D6,Research,1.0
+2024-12,E046,D2,Engineering,1.0
+2024-12,E047,D1,Arts & Sciences,1.0
+2024-12,E048,D2,Engineering,0.5
+2024-12,E049,D5,Finance,0.5
+2024-12,E050,D1,Arts & Sciences,0.5
+2024-12,E051,D5,Finance,1.0
+2024-12,E052,D6,Research,0.5
+2024-12,E053,D5,Finance,1.0
+2024-12,E054,D1,Arts & Sciences,0.75
+2024-12,E055,D5,Finance,1.0
+2024-12,E056,D1,Arts & Sciences,0.5
+2024-12,E057,D6,Research,1.0
+2024-12,E058,D1,Arts & Sciences,1.0
+2024-12,E059,D4,Libraries,0.5
+2024-12,E060,D1,Arts & Sciences,1.0
+2024-12,E061,D5,Finance,1.0
+2024-12,E062,D2,Engineering,1.0
+2024-12,E063,D4,Libraries,0.75
+2024-12,E064,D2,Engineering,0.5
+2024-12,E065,D2,Engineering,1.0
+2024-12,E066,D3,Student Affairs,1.0
+2024-12,E067,D1,Arts & Sciences,1.0
+2024-12,E068,D1,Arts & Sciences,0.5
+2024-12,E069,D1,Arts & Sciences,0.5
+2024-12,E070,D1,Arts & Sciences,1.0
+2024-12,E071,D5,Finance,1.0
+2024-12,E072,D5,Finance,1.0
+2024-12,E073,D6,Research,1.0
+2024-12,E074,D3,Student Affairs,1.0
+2024-12,E075,D1,Arts & Sciences,1.0
+2024-12,E076,D1,Arts & Sciences,0.75
+2024-12,E077,D5,Finance,1.0
+2024-12,E078,D3,Student Affairs,1.0
+2024-12,E079,D2,Engineering,1.0
+2024-12,E080,D3,Student Affairs,0.5
+2024-12,E081,D6,Research,1.0
+2024-12,E082,D2,Engineering,1.0
+2024-12,E083,D5,Finance,1.0
+2024-12,E084,D3,Student Affairs,0.75
+2024-12,E085,D2,Engineering,1.0
+2024-12,E086,D5,Finance,1.0
+2024-12,E087,D6,Research,1.0
+2024-12,E088,D4,Libraries,0.5
+2024-12,E089,D1,Arts & Sciences,1.0
+2024-12,E090,D2,Engineering,0.5
+2024-12,E091,D1,Arts & Sciences,1.0
+2024-12,E092,D6,Research,1.0
+2024-12,E093,D4,Libraries,1.0
+2024-12,E094,D4,Libraries,1.0
+2024-12,E095,D6,Research,1.0
+2024-12,E096,D1,Arts & Sciences,1.0
+2024-12,E097,D3,Student Affairs,1.0
+2024-12,E098,D1,Arts & Sciences,1.0
+2024-12,E099,D1,Arts & Sciences,1.0
+2024-12,E100,D6,Research,1.0
+2024-12,E101,D3,Student Affairs,1.0
+2024-12,E102,D6,Research,1.0
+2024-12,E103,D1,Arts & Sciences,0.75
+2024-12,E104,D5,Finance,0.75
+2024-12,E105,D2,Engineering,1.0
+2024-12,E106,D1,Arts & Sciences,1.0
+2024-12,E107,D3,Student Affairs,1.0
+2024-12,E108,D2,Engineering,0.5
+2024-12,E109,D2,Engineering,1.0
+2024-12,E110,D2,Engineering,0.5
+2024-12,E111,D5,Finance,1.0
+2024-12,E112,D3,Student Affairs,1.0
+2024-12,E113,D6,Research,1.0
+2024-12,E114,D6,Research,1.0
+2024-12,E115,D1,Arts & Sciences,1.0
+2024-12,E116,D3,Student Affairs,1.0
+2024-12,E117,D6,Research,0.75
+2024-12,E118,D2,Engineering,1.0
+2024-12,E119,D3,Student Affairs,0.5
+2024-12,E120,D2,Engineering,1.0
+2024-12,E121,D5,Finance,1.0
+2024-12,E122,D1,Arts & Sciences,1.0
+2024-12,E123,D5,Finance,1.0
+2024-12,E124,D4,Libraries,0.75
+2024-12,E125,D2,Engineering,0.75
+2024-12,E126,D2,Engineering,0.75
+2024-12,E127,D2,Engineering,0.5
+2024-12,E128,D6,Research,1.0
+2024-12,E129,D2,Engineering,1.0
+2024-12,E130,D2,Engineering,1.0
+2024-12,E131,D1,Arts & Sciences,1.0
+2024-12,E132,D5,Finance,1.0
+2024-12,E133,D5,Finance,1.0
+2024-12,E134,D2,Engineering,0.5
+2024-12,E135,D2,Engineering,1.0
+2024-12,E136,D5,Finance,1.0
+2024-12,E137,D3,Student Affairs,1.0
+2024-12,E138,D1,Arts & Sciences,0.75
+2024-12,E139,D2,Engineering,1.0
+2024-12,E140,D6,Research,1.0
+2024-12,E141,D2,Engineering,1.0
+2024-12,E142,D3,Student Affairs,1.0
+2024-12,E143,D6,Research,1.0
+2024-12,E144,D4,Libraries,1.0
+2024-12,E145,D1,Arts & Sciences,1.0
+2024-12,E146,D2,Engineering,1.0
+2024-12,E147,D4,Libraries,1.0
+2024-12,E148,D4,Libraries,1.0
+2024-12,E149,D1,Arts & Sciences,0.75
+2024-12,E150,D6,Research,1.0
+2024-12,E151,D6,Research,1.0
+2024-12,E152,D3,Student Affairs,0.5
+2024-12,E153,D1,Arts & Sciences,1.0
+2024-12,E154,D6,Research,1.0
+2024-12,E155,D3,Student Affairs,1.0
+2024-12,E156,D2,Engineering,1.0
+2024-12,E157,D3,Student Affairs,0.75
+2024-12,E158,D2,Engineering,1.0
+2024-12,E159,D2,Engineering,0.75
+2024-12,E160,D3,Student Affairs,0.5
+2024-12,E161,D3,Student Affairs,1.0
+2024-12,E162,D1,Arts & Sciences,0.75
+2024-12,E163,D3,Student Affairs,0.5
+2024-12,E164,D5,Finance,1.0
+2024-12,E165,D5,Finance,1.0
+2024-12,E166,D5,Finance,0.75
+2024-12,E167,D4,Libraries,0.5
+2024-12,E168,D2,Engineering,0.5
+2024-12,E169,D1,Arts & Sciences,1.0
+2024-12,E170,D4,Libraries,1.0
+2024-12,E171,D5,Finance,1.0
+2024-12,E172,D2,Engineering,1.0
+2024-12,E173,D6,Research,0.5
+2024-12,E174,D2,Engineering,1.0
+2024-12,E175,D6,Research,0.5
+2024-12,E176,D3,Student Affairs,1.0
+2024-12,E177,D4,Libraries,1.0
+2024-12,E178,D1,Arts & Sciences,0.5
+2024-12,E179,D4,Libraries,1.0
+2024-12,E180,D5,Finance,1.0
+2024-12,E181,D5,Finance,1.0
+2024-12,E182,D3,Student Affairs,1.0
+2024-12,E183,D1,Arts & Sciences,1.0
+2024-12,E184,D2,Engineering,0.5
+2024-12,E185,D4,Libraries,1.0
+2024-12,E186,D6,Research,0.5
+2024-12,E187,D2,Engineering,1.0
+2024-12,E188,D2,Engineering,0.5
+2024-12,E189,D4,Libraries,1.0
+2024-12,E190,D3,Student Affairs,1.0
+2024-12,E191,D1,Arts & Sciences,1.0
+2024-12,E192,D3,Student Affairs,1.0
+2025-01,E001,D2,Engineering,1.0
+2025-01,E002,D2,Engineering,1.0
+2025-01,E003,D6,Research,1.0
+2025-01,E004,D1,Arts & Sciences,1.0
+2025-01,E005,D3,Student Affairs,1.0
+2025-01,E006,D2,Engineering,0.75
+2025-01,E007,D3,Student Affairs,1.0
+2025-01,E008,D4,Libraries,1.0
+2025-01,E009,D2,Engineering,1.0
+2025-01,E010,D5,Finance,0.75
+2025-01,E011,D2,Engineering,1.0
+2025-01,E012,D5,Finance,1.0
+2025-01,E013,D6,Research,1.0
+2025-01,E014,D1,Arts & Sciences,1.0
+2025-01,E015,D6,Research,1.0
+2025-01,E016,D1,Arts & Sciences,1.0
+2025-01,E017,D3,Student Affairs,1.0
+2025-01,E018,D5,Finance,1.0
+2025-01,E019,D6,Research,1.0
+2025-01,E020,D5,Finance,0.75
+2025-01,E021,D3,Student Affairs,1.0
+2025-01,E022,D6,Research,1.0
+2025-01,E023,D5,Finance,1.0
+2025-01,E024,D6,Research,1.0
+2025-01,E025,D2,Engineering,1.0
+2025-01,E026,D5,Finance,1.0
+2025-01,E027,D2,Engineering,1.0
+2025-01,E028,D3,Student Affairs,1.0
+2025-01,E029,D3,Student Affairs,1.0
+2025-01,E030,D4,Libraries,1.0
+2025-01,E031,D1,Arts & Sciences,0.75
+2025-01,E032,D4,Libraries,1.0
+2025-01,E033,D1,Arts & Sciences,1.0
+2025-01,E034,D6,Research,0.5
+2025-01,E035,D1,Arts & Sciences,1.0
+2025-01,E036,D1,Arts & Sciences,1.0
+2025-01,E037,D5,Finance,1.0
+2025-01,E038,D3,Student Affairs,1.0
+2025-01,E039,D1,Arts & Sciences,1.0
+2025-01,E040,D5,Finance,0.75
+2025-01,E041,D1,Arts & Sciences,1.0
+2025-01,E042,D1,Arts & Sciences,0.5
+2025-01,E043,D3,Student Affairs,1.0
+2025-01,E044,D4,Libraries,1.0
+2025-01,E045,D6,Research,1.0
+2025-01,E046,D2,Engineering,1.0
+2025-01,E047,D1,Arts & Sciences,1.0
+2025-01,E048,D2,Engineering,0.5
+2025-01,E049,D5,Finance,0.5
+2025-01,E050,D1,Arts & Sciences,0.5
+2025-01,E051,D5,Finance,1.0
+2025-01,E052,D6,Research,0.5
+2025-01,E053,D5,Finance,1.0
+2025-01,E054,D1,Arts & Sciences,0.75
+2025-01,E055,D5,Finance,1.0
+2025-01,E056,D1,Arts & Sciences,0.5
+2025-01,E057,D6,Research,1.0
+2025-01,E058,D1,Arts & Sciences,1.0
+2025-01,E059,D4,Libraries,0.5
+2025-01,E060,D1,Arts & Sciences,1.0
+2025-01,E061,D5,Finance,1.0
+2025-01,E062,D2,Engineering,1.0
+2025-01,E063,D4,Libraries,0.75
+2025-01,E064,D2,Engineering,0.5
+2025-01,E065,D2,Engineering,1.0
+2025-01,E066,D3,Student Affairs,1.0
+2025-01,E067,D1,Arts & Sciences,1.0
+2025-01,E068,D1,Arts & Sciences,0.5
+2025-01,E069,D1,Arts & Sciences,0.5
+2025-01,E070,D1,Arts & Sciences,1.0
+2025-01,E071,D5,Finance,1.0
+2025-01,E072,D5,Finance,1.0
+2025-01,E073,D6,Research,1.0
+2025-01,E074,D3,Student Affairs,1.0
+2025-01,E075,D1,Arts & Sciences,1.0
+2025-01,E076,D1,Arts & Sciences,0.75
+2025-01,E077,D5,Finance,1.0
+2025-01,E078,D3,Student Affairs,1.0
+2025-01,E079,D2,Engineering,1.0
+2025-01,E080,D3,Student Affairs,0.5
+2025-01,E081,D6,Research,1.0
+2025-01,E082,D2,Engineering,1.0
+2025-01,E083,D5,Finance,1.0
+2025-01,E084,D3,Student Affairs,0.75
+2025-01,E085,D2,Engineering,1.0
+2025-01,E086,D5,Finance,1.0
+2025-01,E087,D6,Research,1.0
+2025-01,E088,D4,Libraries,0.5
+2025-01,E089,D1,Arts & Sciences,1.0
+2025-01,E090,D2,Engineering,0.5
+2025-01,E091,D1,Arts & Sciences,1.0
+2025-01,E092,D6,Research,1.0
+2025-01,E093,D4,Libraries,1.0
+2025-01,E094,D4,Libraries,1.0
+2025-01,E095,D6,Research,1.0
+2025-01,E096,D1,Arts & Sciences,1.0
+2025-01,E097,D3,Student Affairs,1.0
+2025-01,E098,D1,Arts & Sciences,1.0
+2025-01,E099,D1,Arts & Sciences,1.0
+2025-01,E100,D6,Research,1.0
+2025-01,E101,D3,Student Affairs,1.0
+2025-01,E102,D6,Research,1.0
+2025-01,E103,D1,Arts & Sciences,0.75
+2025-01,E104,D5,Finance,0.75
+2025-01,E105,D2,Engineering,1.0
+2025-01,E106,D1,Arts & Sciences,1.0
+2025-01,E107,D3,Student Affairs,1.0
+2025-01,E108,D2,Engineering,0.5
+2025-01,E109,D2,Engineering,1.0
+2025-01,E110,D2,Engineering,0.5
+2025-01,E111,D5,Finance,1.0
+2025-01,E112,D3,Student Affairs,1.0
+2025-01,E113,D6,Research,1.0
+2025-01,E114,D6,Research,1.0
+2025-01,E115,D1,Arts & Sciences,1.0
+2025-01,E116,D3,Student Affairs,1.0
+2025-01,E117,D6,Research,0.75
+2025-01,E118,D2,Engineering,1.0
+2025-01,E119,D3,Student Affairs,0.5
+2025-01,E120,D2,Engineering,1.0
+2025-01,E121,D5,Finance,1.0
+2025-01,E122,D1,Arts & Sciences,1.0
+2025-01,E123,D5,Finance,1.0
+2025-01,E124,D4,Libraries,0.75
+2025-01,E125,D2,Engineering,0.75
+2025-01,E126,D2,Engineering,0.75
+2025-01,E127,D2,Engineering,0.5
+2025-01,E128,D6,Research,1.0
+2025-01,E129,D2,Engineering,1.0
+2025-01,E130,D2,Engineering,1.0
+2025-01,E131,D1,Arts & Sciences,1.0
+2025-01,E132,D5,Finance,1.0
+2025-01,E133,D5,Finance,1.0
+2025-01,E134,D2,Engineering,0.5
+2025-01,E135,D2,Engineering,1.0
+2025-01,E136,D5,Finance,1.0
+2025-01,E137,D3,Student Affairs,1.0
+2025-01,E138,D1,Arts & Sciences,0.75
+2025-01,E139,D2,Engineering,1.0
+2025-01,E140,D6,Research,1.0
+2025-01,E141,D2,Engineering,1.0
+2025-01,E142,D3,Student Affairs,1.0
+2025-01,E143,D6,Research,1.0
+2025-01,E144,D4,Libraries,1.0
+2025-01,E145,D1,Arts & Sciences,1.0
+2025-01,E146,D2,Engineering,1.0
+2025-01,E147,D4,Libraries,1.0
+2025-01,E148,D4,Libraries,1.0
+2025-01,E149,D1,Arts & Sciences,0.75
+2025-01,E150,D6,Research,1.0
+2025-01,E151,D6,Research,1.0
+2025-01,E152,D3,Student Affairs,0.5
+2025-01,E153,D1,Arts & Sciences,1.0
+2025-01,E154,D6,Research,1.0
+2025-01,E155,D3,Student Affairs,1.0
+2025-01,E156,D2,Engineering,1.0
+2025-01,E157,D3,Student Affairs,0.75
+2025-01,E158,D2,Engineering,1.0
+2025-01,E159,D2,Engineering,0.75
+2025-01,E160,D3,Student Affairs,0.5
+2025-01,E161,D3,Student Affairs,1.0
+2025-01,E162,D1,Arts & Sciences,0.75
+2025-01,E163,D3,Student Affairs,0.5
+2025-01,E164,D5,Finance,1.0
+2025-01,E165,D5,Finance,1.0
+2025-01,E166,D5,Finance,0.75
+2025-01,E167,D4,Libraries,0.5
+2025-01,E168,D2,Engineering,0.5
+2025-01,E169,D1,Arts & Sciences,1.0
+2025-01,E170,D4,Libraries,1.0
+2025-01,E171,D5,Finance,1.0
+2025-01,E172,D2,Engineering,1.0
+2025-01,E173,D6,Research,0.5
+2025-01,E174,D2,Engineering,1.0
+2025-01,E175,D6,Research,0.5
+2025-01,E176,D3,Student Affairs,1.0
+2025-01,E177,D4,Libraries,1.0
+2025-01,E178,D1,Arts & Sciences,0.5
+2025-01,E179,D4,Libraries,1.0
+2025-01,E180,D5,Finance,1.0
+2025-01,E181,D5,Finance,1.0
+2025-01,E182,D3,Student Affairs,1.0
+2025-01,E183,D1,Arts & Sciences,1.0
+2025-01,E184,D2,Engineering,0.5
+2025-01,E185,D4,Libraries,1.0
+2025-01,E186,D6,Research,0.5
+2025-01,E187,D2,Engineering,1.0
+2025-01,E188,D2,Engineering,0.5
+2025-01,E189,D4,Libraries,1.0
+2025-01,E190,D3,Student Affairs,1.0
+2025-01,E191,D1,Arts & Sciences,1.0
+2025-01,E192,D3,Student Affairs,1.0
+2025-01,E193,D4,Libraries,0.5
+2025-01,E194,D1,Arts & Sciences,0.5
+2025-01,E195,D1,Arts & Sciences,1.0
+2025-01,E196,D1,Arts & Sciences,1.0
+2025-01,E197,D1,Arts & Sciences,1.0
+2025-01,E198,D1,Arts & Sciences,1.0
+2025-02,E001,D2,Engineering,1.0
+2025-02,E002,D2,Engineering,1.0
+2025-02,E003,D6,Research,1.0
+2025-02,E004,D1,Arts & Sciences,1.0
+2025-02,E005,D3,Student Affairs,1.0
+2025-02,E006,D2,Engineering,0.75
+2025-02,E007,D3,Student Affairs,1.0
+2025-02,E008,D4,Libraries,1.0
+2025-02,E009,D2,Engineering,1.0
+2025-02,E010,D5,Finance,0.75
+2025-02,E011,D2,Engineering,1.0
+2025-02,E012,D5,Finance,1.0
+2025-02,E013,D6,Research,1.0
+2025-02,E014,D1,Arts & Sciences,1.0
+2025-02,E015,D6,Research,1.0
+2025-02,E016,D1,Arts & Sciences,1.0
+2025-02,E017,D3,Student Affairs,1.0
+2025-02,E018,D5,Finance,1.0
+2025-02,E019,D6,Research,1.0
+2025-02,E020,D5,Finance,0.75
+2025-02,E021,D3,Student Affairs,1.0
+2025-02,E022,D6,Research,1.0
+2025-02,E023,D5,Finance,1.0
+2025-02,E024,D6,Research,1.0
+2025-02,E025,D2,Engineering,1.0
+2025-02,E026,D3,Student Affairs,1.0
+2025-02,E027,D2,Engineering,1.0
+2025-02,E028,D3,Student Affairs,1.0
+2025-02,E029,D3,Student Affairs,1.0
+2025-02,E030,D4,Libraries,1.0
+2025-02,E031,D1,Arts & Sciences,0.75
+2025-02,E032,D4,Libraries,1.0
+2025-02,E033,D1,Arts & Sciences,1.0
+2025-02,E034,D6,Research,0.5
+2025-02,E035,D1,Arts & Sciences,1.0
+2025-02,E036,D1,Arts & Sciences,1.0
+2025-02,E037,D5,Finance,1.0
+2025-02,E038,D6,Research,1.0
+2025-02,E039,D1,Arts & Sciences,1.0
+2025-02,E040,D5,Finance,0.75
+2025-02,E041,D1,Arts & Sciences,1.0
+2025-02,E042,D1,Arts & Sciences,0.5
+2025-02,E043,D3,Student Affairs,1.0
+2025-02,E044,D4,Libraries,1.0
+2025-02,E045,D6,Research,1.0
+2025-02,E046,D2,Engineering,1.0
+2025-02,E047,D1,Arts & Sciences,1.0
+2025-02,E048,D2,Engineering,0.5
+2025-02,E049,D5,Finance,0.5
+2025-02,E050,D1,Arts & Sciences,0.5
+2025-02,E051,D5,Finance,1.0
+2025-02,E052,D6,Research,0.5
+2025-02,E053,D5,Finance,1.0
+2025-02,E054,D1,Arts & Sciences,0.75
+2025-02,E055,D5,Finance,1.0
+2025-02,E056,D1,Arts & Sciences,0.5
+2025-02,E057,D6,Research,1.0
+2025-02,E058,D1,Arts & Sciences,1.0
+2025-02,E059,D4,Libraries,0.5
+2025-02,E060,D1,Arts & Sciences,1.0
+2025-02,E061,D5,Finance,1.0
+2025-02,E062,D2,Engineering,1.0
+2025-02,E063,D4,Libraries,0.75
+2025-02,E064,D2,Engineering,0.5
+2025-02,E065,D2,Engineering,1.0
+2025-02,E066,D3,Student Affairs,1.0
+2025-02,E067,D1,Arts & Sciences,1.0
+2025-02,E068,D1,Arts & Sciences,0.5
+2025-02,E069,D1,Arts & Sciences,0.5
+2025-02,E070,D1,Arts & Sciences,1.0
+2025-02,E071,D5,Finance,1.0
+2025-02,E072,D5,Finance,1.0
+2025-02,E073,D6,Research,1.0
+2025-02,E074,D3,Student Affairs,1.0
+2025-02,E075,D1,Arts & Sciences,1.0
+2025-02,E076,D1,Arts & Sciences,0.75
+2025-02,E077,D5,Finance,1.0
+2025-02,E078,D3,Student Affairs,1.0
+2025-02,E079,D2,Engineering,1.0
+2025-02,E080,D3,Student Affairs,0.5
+2025-02,E081,D6,Research,1.0
+2025-02,E082,D2,Engineering,1.0
+2025-02,E083,D5,Finance,1.0
+2025-02,E084,D3,Student Affairs,0.75
+2025-02,E085,D2,Engineering,1.0
+2025-02,E086,D5,Finance,1.0
+2025-02,E087,D6,Research,1.0
+2025-02,E088,D4,Libraries,0.5
+2025-02,E089,D1,Arts & Sciences,1.0
+2025-02,E090,D2,Engineering,0.5
+2025-02,E091,D1,Arts & Sciences,1.0
+2025-02,E092,D6,Research,1.0
+2025-02,E093,D4,Libraries,1.0
+2025-02,E094,D4,Libraries,1.0
+2025-02,E095,D6,Research,1.0
+2025-02,E096,D1,Arts & Sciences,1.0
+2025-02,E097,D3,Student Affairs,1.0
+2025-02,E098,D1,Arts & Sciences,1.0
+2025-02,E099,D1,Arts & Sciences,1.0
+2025-02,E100,D6,Research,1.0
+2025-02,E101,D3,Student Affairs,1.0
+2025-02,E102,D6,Research,1.0
+2025-02,E103,D1,Arts & Sciences,0.75
+2025-02,E104,D5,Finance,0.75
+2025-02,E105,D2,Engineering,1.0
+2025-02,E106,D1,Arts & Sciences,1.0
+2025-02,E107,D3,Student Affairs,1.0
+2025-02,E108,D2,Engineering,0.5
+2025-02,E109,D2,Engineering,1.0
+2025-02,E110,D2,Engineering,0.5
+2025-02,E111,D5,Finance,1.0
+2025-02,E112,D3,Student Affairs,1.0
+2025-02,E113,D6,Research,1.0
+2025-02,E114,D6,Research,1.0
+2025-02,E115,D1,Arts & Sciences,1.0
+2025-02,E116,D3,Student Affairs,1.0
+2025-02,E117,D6,Research,0.75
+2025-02,E118,D2,Engineering,1.0
+2025-02,E119,D3,Student Affairs,0.5
+2025-02,E120,D2,Engineering,1.0
+2025-02,E121,D5,Finance,1.0
+2025-02,E122,D1,Arts & Sciences,1.0
+2025-02,E123,D5,Finance,1.0
+2025-02,E124,D4,Libraries,0.75
+2025-02,E125,D2,Engineering,0.75
+2025-02,E126,D2,Engineering,0.75
+2025-02,E127,D2,Engineering,0.5
+2025-02,E128,D6,Research,1.0
+2025-02,E129,D2,Engineering,1.0
+2025-02,E130,D2,Engineering,1.0
+2025-02,E131,D1,Arts & Sciences,1.0
+2025-02,E132,D5,Finance,1.0
+2025-02,E133,D5,Finance,1.0
+2025-02,E134,D2,Engineering,0.5
+2025-02,E135,D2,Engineering,1.0
+2025-02,E136,D5,Finance,1.0
+2025-02,E137,D3,Student Affairs,1.0
+2025-02,E138,D1,Arts & Sciences,0.75
+2025-02,E139,D2,Engineering,1.0
+2025-02,E140,D6,Research,1.0
+2025-02,E141,D2,Engineering,1.0
+2025-02,E142,D3,Student Affairs,1.0
+2025-02,E143,D6,Research,1.0
+2025-02,E144,D4,Libraries,1.0
+2025-02,E145,D1,Arts & Sciences,1.0
+2025-02,E146,D2,Engineering,1.0
+2025-02,E147,D4,Libraries,1.0
+2025-02,E148,D4,Libraries,1.0
+2025-02,E149,D1,Arts & Sciences,0.75
+2025-02,E150,D6,Research,1.0
+2025-02,E151,D6,Research,1.0
+2025-02,E152,D3,Student Affairs,0.5
+2025-02,E153,D1,Arts & Sciences,1.0
+2025-02,E154,D6,Research,1.0
+2025-02,E155,D3,Student Affairs,1.0
+2025-02,E156,D2,Engineering,1.0
+2025-02,E157,D3,Student Affairs,0.75
+2025-02,E158,D2,Engineering,1.0
+2025-02,E159,D2,Engineering,0.75
+2025-02,E160,D3,Student Affairs,0.5
+2025-02,E161,D3,Student Affairs,1.0
+2025-02,E162,D1,Arts & Sciences,0.75
+2025-02,E163,D3,Student Affairs,0.5
+2025-02,E164,D5,Finance,1.0
+2025-02,E165,D5,Finance,1.0
+2025-02,E166,D5,Finance,0.75
+2025-02,E167,D4,Libraries,0.5
+2025-02,E168,D2,Engineering,0.5
+2025-02,E169,D1,Arts & Sciences,1.0
+2025-02,E170,D4,Libraries,1.0
+2025-02,E171,D5,Finance,1.0
+2025-02,E172,D2,Engineering,1.0
+2025-02,E173,D6,Research,0.5
+2025-02,E174,D2,Engineering,1.0
+2025-02,E175,D6,Research,0.5
+2025-02,E176,D3,Student Affairs,1.0
+2025-02,E177,D4,Libraries,1.0
+2025-02,E178,D1,Arts & Sciences,0.5
+2025-02,E179,D4,Libraries,1.0
+2025-02,E180,D5,Finance,1.0
+2025-02,E181,D5,Finance,1.0
+2025-02,E182,D3,Student Affairs,1.0
+2025-02,E183,D1,Arts & Sciences,1.0
+2025-02,E184,D2,Engineering,0.5
+2025-02,E185,D4,Libraries,1.0
+2025-02,E186,D6,Research,0.5
+2025-02,E187,D2,Engineering,1.0
+2025-02,E188,D2,Engineering,0.5
+2025-02,E189,D4,Libraries,1.0
+2025-02,E190,D3,Student Affairs,1.0
+2025-02,E191,D1,Arts & Sciences,1.0
+2025-02,E192,D3,Student Affairs,1.0
+2025-02,E193,D4,Libraries,0.5
+2025-02,E194,D1,Arts & Sciences,0.5
+2025-02,E195,D1,Arts & Sciences,1.0
+2025-02,E196,D1,Arts & Sciences,1.0
+2025-02,E197,D1,Arts & Sciences,1.0
+2025-02,E198,D1,Arts & Sciences,1.0
+2025-02,E199,D2,Engineering,0.75
+2025-02,E200,D4,Libraries,1.0
+2025-02,E201,D2,Engineering,1.0
+2025-03,E001,D2,Engineering,1.0
+2025-03,E002,D2,Engineering,1.0
+2025-03,E003,D6,Research,1.0
+2025-03,E004,D1,Arts & Sciences,1.0
+2025-03,E005,D3,Student Affairs,1.0
+2025-03,E006,D2,Engineering,0.75
+2025-03,E007,D3,Student Affairs,1.0
+2025-03,E008,D4,Libraries,1.0
+2025-03,E009,D2,Engineering,1.0
+2025-03,E010,D5,Finance,0.75
+2025-03,E011,D2,Engineering,1.0
+2025-03,E012,D5,Finance,1.0
+2025-03,E013,D6,Research,1.0
+2025-03,E014,D1,Arts & Sciences,1.0
+2025-03,E015,D6,Research,1.0
+2025-03,E016,D1,Arts & Sciences,1.0
+2025-03,E017,D3,Student Affairs,1.0
+2025-03,E018,D5,Finance,1.0
+2025-03,E019,D6,Research,1.0
+2025-03,E020,D5,Finance,0.75
+2025-03,E021,D3,Student Affairs,1.0
+2025-03,E022,D6,Research,1.0
+2025-03,E023,D5,Finance,1.0
+2025-03,E024,D6,Research,1.0
+2025-03,E025,D2,Engineering,1.0
+2025-03,E026,D3,Student Affairs,1.0
+2025-03,E027,D5,Finance,1.0
+2025-03,E028,D3,Student Affairs,1.0
+2025-03,E029,D3,Student Affairs,1.0
+2025-03,E030,D4,Libraries,1.0
+2025-03,E031,D1,Arts & Sciences,0.75
+2025-03,E032,D4,Libraries,1.0
+2025-03,E033,D1,Arts & Sciences,1.0
+2025-03,E034,D6,Research,0.5
+2025-03,E035,D1,Arts & Sciences,1.0
+2025-03,E036,D1,Arts & Sciences,1.0
+2025-03,E037,D5,Finance,1.0
+2025-03,E038,D6,Research,1.0
+2025-03,E039,D5,Finance,1.0
+2025-03,E040,D5,Finance,0.75
+2025-03,E041,D1,Arts & Sciences,1.0
+2025-03,E042,D1,Arts & Sciences,0.5
+2025-03,E043,D3,Student Affairs,1.0
+2025-03,E044,D4,Libraries,1.0
+2025-03,E045,D6,Research,1.0
+2025-03,E046,D2,Engineering,1.0
+2025-03,E047,D1,Arts & Sciences,1.0
+2025-03,E048,D2,Engineering,0.5
+2025-03,E049,D5,Finance,0.5
+2025-03,E050,D1,Arts & Sciences,0.5
+2025-03,E051,D5,Finance,1.0
+2025-03,E052,D6,Research,0.5
+2025-03,E053,D5,Finance,1.0
+2025-03,E054,D1,Arts & Sciences,0.75
+2025-03,E055,D5,Finance,1.0
+2025-03,E056,D1,Arts & Sciences,0.5
+2025-03,E057,D6,Research,1.0
+2025-03,E058,D1,Arts & Sciences,1.0
+2025-03,E059,D4,Libraries,0.5
+2025-03,E060,D1,Arts & Sciences,1.0
+2025-03,E061,D5,Finance,1.0
+2025-03,E062,D2,Engineering,1.0
+2025-03,E063,D4,Libraries,0.75
+2025-03,E064,D2,Engineering,0.5
+2025-03,E065,D2,Engineering,1.0
+2025-03,E066,D3,Student Affairs,1.0
+2025-03,E067,D1,Arts & Sciences,1.0
+2025-03,E068,D1,Arts & Sciences,0.5
+2025-03,E069,D1,Arts & Sciences,0.5
+2025-03,E070,D1,Arts & Sciences,1.0
+2025-03,E071,D5,Finance,1.0
+2025-03,E072,D5,Finance,1.0
+2025-03,E073,D6,Research,1.0
+2025-03,E074,D3,Student Affairs,1.0
+2025-03,E075,D1,Arts & Sciences,1.0
+2025-03,E076,D1,Arts & Sciences,0.75
+2025-03,E077,D5,Finance,1.0
+2025-03,E078,D3,Student Affairs,1.0
+2025-03,E079,D2,Engineering,1.0
+2025-03,E080,D3,Student Affairs,0.5
+2025-03,E081,D6,Research,1.0
+2025-03,E082,D2,Engineering,1.0
+2025-03,E083,D5,Finance,1.0
+2025-03,E084,D3,Student Affairs,0.75
+2025-03,E085,D2,Engineering,1.0
+2025-03,E086,D5,Finance,1.0
+2025-03,E087,D6,Research,1.0
+2025-03,E088,D4,Libraries,0.5
+2025-03,E089,D1,Arts & Sciences,1.0
+2025-03,E090,D2,Engineering,0.5
+2025-03,E091,D1,Arts & Sciences,1.0
+2025-03,E092,D6,Research,1.0
+2025-03,E093,D4,Libraries,1.0
+2025-03,E094,D4,Libraries,1.0
+2025-03,E095,D6,Research,1.0
+2025-03,E096,D1,Arts & Sciences,1.0
+2025-03,E097,D3,Student Affairs,1.0
+2025-03,E098,D1,Arts & Sciences,1.0
+2025-03,E099,D1,Arts & Sciences,1.0
+2025-03,E100,D6,Research,1.0
+2025-03,E101,D3,Student Affairs,1.0
+2025-03,E102,D6,Research,1.0
+2025-03,E103,D1,Arts & Sciences,0.75
+2025-03,E104,D5,Finance,0.75
+2025-03,E105,D2,Engineering,1.0
+2025-03,E106,D1,Arts & Sciences,1.0
+2025-03,E107,D3,Student Affairs,1.0
+2025-03,E108,D2,Engineering,0.5
+2025-03,E109,D2,Engineering,1.0
+2025-03,E110,D2,Engineering,0.5
+2025-03,E111,D5,Finance,1.0
+2025-03,E112,D3,Student Affairs,1.0
+2025-03,E113,D6,Research,1.0
+2025-03,E114,D6,Research,1.0
+2025-03,E115,D1,Arts & Sciences,1.0
+2025-03,E116,D3,Student Affairs,1.0
+2025-03,E117,D6,Research,0.75
+2025-03,E118,D2,Engineering,1.0
+2025-03,E119,D3,Student Affairs,0.5
+2025-03,E120,D2,Engineering,1.0
+2025-03,E121,D5,Finance,1.0
+2025-03,E122,D1,Arts & Sciences,1.0
+2025-03,E123,D5,Finance,1.0
+2025-03,E124,D4,Libraries,0.75
+2025-03,E125,D2,Engineering,0.75
+2025-03,E126,D2,Engineering,0.75
+2025-03,E127,D2,Engineering,0.5
+2025-03,E128,D6,Research,1.0
+2025-03,E129,D2,Engineering,1.0
+2025-03,E130,D2,Engineering,1.0
+2025-03,E131,D1,Arts & Sciences,1.0
+2025-03,E132,D5,Finance,1.0
+2025-03,E133,D5,Finance,1.0
+2025-03,E134,D2,Engineering,0.5
+2025-03,E135,D2,Engineering,1.0
+2025-03,E136,D5,Finance,1.0
+2025-03,E137,D3,Student Affairs,1.0
+2025-03,E138,D1,Arts & Sciences,0.75
+2025-03,E139,D2,Engineering,1.0
+2025-03,E140,D6,Research,1.0
+2025-03,E141,D2,Engineering,1.0
+2025-03,E142,D3,Student Affairs,1.0
+2025-03,E143,D6,Research,1.0
+2025-03,E144,D4,Libraries,1.0
+2025-03,E145,D1,Arts & Sciences,1.0
+2025-03,E146,D2,Engineering,1.0
+2025-03,E147,D4,Libraries,1.0
+2025-03,E148,D4,Libraries,1.0
+2025-03,E149,D1,Arts & Sciences,0.75
+2025-03,E150,D6,Research,1.0
+2025-03,E151,D6,Research,1.0
+2025-03,E152,D3,Student Affairs,0.5
+2025-03,E153,D1,Arts & Sciences,1.0
+2025-03,E154,D6,Research,1.0
+2025-03,E155,D3,Student Affairs,1.0
+2025-03,E156,D2,Engineering,1.0
+2025-03,E157,D3,Student Affairs,0.75
+2025-03,E158,D2,Engineering,1.0
+2025-03,E159,D2,Engineering,0.75
+2025-03,E160,D3,Student Affairs,0.5
+2025-03,E161,D3,Student Affairs,1.0
+2025-03,E162,D1,Arts & Sciences,0.75
+2025-03,E163,D3,Student Affairs,0.5
+2025-03,E164,D5,Finance,1.0
+2025-03,E165,D5,Finance,1.0
+2025-03,E166,D5,Finance,0.75
+2025-03,E167,D4,Libraries,0.5
+2025-03,E168,D2,Engineering,0.5
+2025-03,E169,D1,Arts & Sciences,1.0
+2025-03,E170,D4,Libraries,1.0
+2025-03,E171,D5,Finance,1.0
+2025-03,E172,D2,Engineering,1.0
+2025-03,E173,D6,Research,0.5
+2025-03,E174,D2,Engineering,1.0
+2025-03,E175,D6,Research,0.5
+2025-03,E176,D3,Student Affairs,1.0
+2025-03,E177,D4,Libraries,1.0
+2025-03,E178,D1,Arts & Sciences,0.5
+2025-03,E179,D4,Libraries,1.0
+2025-03,E180,D5,Finance,1.0
+2025-03,E181,D5,Finance,1.0
+2025-03,E182,D3,Student Affairs,1.0
+2025-03,E183,D1,Arts & Sciences,1.0
+2025-03,E184,D2,Engineering,0.5
+2025-03,E185,D4,Libraries,1.0
+2025-03,E186,D6,Research,0.5
+2025-03,E187,D2,Engineering,1.0
+2025-03,E188,D2,Engineering,0.5
+2025-03,E189,D4,Libraries,1.0
+2025-03,E190,D3,Student Affairs,1.0
+2025-03,E191,D1,Arts & Sciences,1.0
+2025-03,E192,D3,Student Affairs,1.0
+2025-03,E193,D4,Libraries,0.5
+2025-03,E194,D1,Arts & Sciences,0.5
+2025-03,E195,D1,Arts & Sciences,1.0
+2025-03,E196,D1,Arts & Sciences,1.0
+2025-03,E197,D1,Arts & Sciences,1.0
+2025-03,E198,D1,Arts & Sciences,1.0
+2025-03,E199,D2,Engineering,0.75
+2025-03,E200,D4,Libraries,1.0
+2025-03,E201,D2,Engineering,1.0
+2025-03,E202,D3,Student Affairs,1.0
+2025-03,E203,D1,Arts & Sciences,0.5
+2025-04,E003,D6,Research,1.0
+2025-04,E004,D1,Arts & Sciences,1.0
+2025-04,E005,D3,Student Affairs,1.0
+2025-04,E006,D2,Engineering,0.75
+2025-04,E007,D3,Student Affairs,1.0
+2025-04,E008,D4,Libraries,1.0
+2025-04,E009,D2,Engineering,1.0
+2025-04,E010,D5,Finance,0.75
+2025-04,E011,D2,Engineering,1.0
+2025-04,E012,D5,Finance,1.0
+2025-04,E013,D6,Research,1.0
+2025-04,E014,D1,Arts & Sciences,1.0
+2025-04,E015,D6,Research,1.0
+2025-04,E016,D1,Arts & Sciences,1.0
+2025-04,E017,D3,Student Affairs,1.0
+2025-04,E018,D5,Finance,1.0
+2025-04,E019,D6,Research,1.0
+2025-04,E020,D5,Finance,0.75
+2025-04,E021,D3,Student Affairs,1.0
+2025-04,E022,D6,Research,1.0
+2025-04,E023,D5,Finance,1.0
+2025-04,E024,D6,Research,1.0
+2025-04,E025,D2,Engineering,1.0
+2025-04,E026,D3,Student Affairs,1.0
+2025-04,E027,D5,Finance,1.0
+2025-04,E028,D4,Libraries,1.0
+2025-04,E029,D3,Student Affairs,1.0
+2025-04,E030,D4,Libraries,1.0
+2025-04,E031,D1,Arts & Sciences,0.75
+2025-04,E032,D4,Libraries,1.0
+2025-04,E033,D1,Arts & Sciences,1.0
+2025-04,E034,D6,Research,0.5
+2025-04,E035,D1,Arts & Sciences,1.0
+2025-04,E036,D1,Arts & Sciences,1.0
+2025-04,E037,D5,Finance,1.0
+2025-04,E038,D6,Research,1.0
+2025-04,E039,D5,Finance,1.0
+2025-04,E040,D1,Arts & Sciences,0.75
+2025-04,E041,D1,Arts & Sciences,1.0
+2025-04,E042,D1,Arts & Sciences,0.5
+2025-04,E043,D3,Student Affairs,1.0
+2025-04,E044,D4,Libraries,1.0
+2025-04,E045,D6,Research,1.0
+2025-04,E046,D2,Engineering,1.0
+2025-04,E047,D1,Arts & Sciences,1.0
+2025-04,E048,D2,Engineering,0.5
+2025-04,E049,D5,Finance,0.5
+2025-04,E050,D1,Arts & Sciences,0.5
+2025-04,E051,D5,Finance,1.0
+2025-04,E052,D6,Research,0.5
+2025-04,E053,D5,Finance,1.0
+2025-04,E054,D1,Arts & Sciences,0.75
+2025-04,E055,D5,Finance,1.0
+2025-04,E056,D1,Arts & Sciences,0.5
+2025-04,E057,D6,Research,1.0
+2025-04,E058,D1,Arts & Sciences,1.0
+2025-04,E059,D4,Libraries,0.5
+2025-04,E060,D1,Arts & Sciences,1.0
+2025-04,E061,D5,Finance,1.0
+2025-04,E062,D2,Engineering,1.0
+2025-04,E063,D4,Libraries,0.75
+2025-04,E064,D2,Engineering,0.5
+2025-04,E065,D2,Engineering,1.0
+2025-04,E066,D3,Student Affairs,1.0
+2025-04,E067,D1,Arts & Sciences,1.0
+2025-04,E068,D1,Arts & Sciences,0.5
+2025-04,E069,D1,Arts & Sciences,0.5
+2025-04,E070,D1,Arts & Sciences,1.0
+2025-04,E071,D5,Finance,1.0
+2025-04,E072,D5,Finance,1.0
+2025-04,E073,D6,Research,1.0
+2025-04,E074,D3,Student Affairs,1.0
+2025-04,E075,D1,Arts & Sciences,1.0
+2025-04,E076,D1,Arts & Sciences,0.75
+2025-04,E077,D5,Finance,1.0
+2025-04,E078,D3,Student Affairs,1.0
+2025-04,E079,D2,Engineering,1.0
+2025-04,E080,D3,Student Affairs,0.5
+2025-04,E081,D6,Research,1.0
+2025-04,E082,D2,Engineering,1.0
+2025-04,E083,D5,Finance,1.0
+2025-04,E084,D3,Student Affairs,0.75
+2025-04,E085,D2,Engineering,1.0
+2025-04,E086,D5,Finance,1.0
+2025-04,E087,D6,Research,1.0
+2025-04,E088,D4,Libraries,0.5
+2025-04,E089,D1,Arts & Sciences,1.0
+2025-04,E090,D2,Engineering,0.5
+2025-04,E091,D1,Arts & Sciences,1.0
+2025-04,E092,D6,Research,1.0
+2025-04,E093,D4,Libraries,1.0
+2025-04,E094,D4,Libraries,1.0
+2025-04,E095,D6,Research,1.0
+2025-04,E096,D1,Arts & Sciences,1.0
+2025-04,E097,D3,Student Affairs,1.0
+2025-04,E098,D1,Arts & Sciences,1.0
+2025-04,E099,D1,Arts & Sciences,1.0
+2025-04,E100,D6,Research,1.0
+2025-04,E101,D3,Student Affairs,1.0
+2025-04,E102,D6,Research,1.0
+2025-04,E103,D1,Arts & Sciences,0.75
+2025-04,E104,D5,Finance,0.75
+2025-04,E105,D2,Engineering,1.0
+2025-04,E106,D1,Arts & Sciences,1.0
+2025-04,E107,D3,Student Affairs,1.0
+2025-04,E108,D2,Engineering,0.5
+2025-04,E109,D2,Engineering,1.0
+2025-04,E110,D2,Engineering,0.5
+2025-04,E111,D5,Finance,1.0
+2025-04,E112,D3,Student Affairs,1.0
+2025-04,E113,D6,Research,1.0
+2025-04,E114,D6,Research,1.0
+2025-04,E115,D1,Arts & Sciences,1.0
+2025-04,E116,D3,Student Affairs,1.0
+2025-04,E117,D6,Research,0.75
+2025-04,E118,D2,Engineering,1.0
+2025-04,E119,D3,Student Affairs,0.5
+2025-04,E120,D2,Engineering,1.0
+2025-04,E121,D5,Finance,1.0
+2025-04,E122,D1,Arts & Sciences,1.0
+2025-04,E123,D5,Finance,1.0
+2025-04,E124,D4,Libraries,0.75
+2025-04,E125,D2,Engineering,0.75
+2025-04,E126,D2,Engineering,0.75
+2025-04,E127,D2,Engineering,0.5
+2025-04,E128,D6,Research,1.0
+2025-04,E129,D2,Engineering,1.0
+2025-04,E130,D2,Engineering,1.0
+2025-04,E131,D1,Arts & Sciences,1.0
+2025-04,E132,D5,Finance,1.0
+2025-04,E133,D5,Finance,1.0
+2025-04,E134,D2,Engineering,0.5
+2025-04,E135,D2,Engineering,1.0
+2025-04,E136,D5,Finance,1.0
+2025-04,E137,D3,Student Affairs,1.0
+2025-04,E138,D1,Arts & Sciences,0.75
+2025-04,E139,D2,Engineering,1.0
+2025-04,E140,D6,Research,1.0
+2025-04,E141,D2,Engineering,1.0
+2025-04,E142,D3,Student Affairs,1.0
+2025-04,E143,D6,Research,1.0
+2025-04,E144,D4,Libraries,1.0
+2025-04,E145,D1,Arts & Sciences,1.0
+2025-04,E146,D2,Engineering,1.0
+2025-04,E147,D4,Libraries,1.0
+2025-04,E148,D4,Libraries,1.0
+2025-04,E149,D1,Arts & Sciences,0.75
+2025-04,E150,D6,Research,1.0
+2025-04,E151,D6,Research,1.0
+2025-04,E152,D3,Student Affairs,0.5
+2025-04,E153,D1,Arts & Sciences,1.0
+2025-04,E154,D6,Research,1.0
+2025-04,E155,D3,Student Affairs,1.0
+2025-04,E156,D2,Engineering,1.0
+2025-04,E157,D3,Student Affairs,0.75
+2025-04,E158,D2,Engineering,1.0
+2025-04,E159,D2,Engineering,0.75
+2025-04,E160,D3,Student Affairs,0.5
+2025-04,E161,D3,Student Affairs,1.0
+2025-04,E162,D1,Arts & Sciences,0.75
+2025-04,E163,D3,Student Affairs,0.5
+2025-04,E164,D5,Finance,1.0
+2025-04,E165,D5,Finance,1.0
+2025-04,E166,D5,Finance,0.75
+2025-04,E167,D4,Libraries,0.5
+2025-04,E168,D2,Engineering,0.5
+2025-04,E169,D1,Arts & Sciences,1.0
+2025-04,E170,D4,Libraries,1.0
+2025-04,E171,D5,Finance,1.0
+2025-04,E172,D2,Engineering,1.0
+2025-04,E173,D6,Research,0.5
+2025-04,E174,D2,Engineering,1.0
+2025-04,E175,D6,Research,0.5
+2025-04,E176,D3,Student Affairs,1.0
+2025-04,E177,D4,Libraries,1.0
+2025-04,E178,D1,Arts & Sciences,0.5
+2025-04,E179,D4,Libraries,1.0
+2025-04,E180,D5,Finance,1.0
+2025-04,E181,D5,Finance,1.0
+2025-04,E182,D3,Student Affairs,1.0
+2025-04,E183,D1,Arts & Sciences,1.0
+2025-04,E184,D2,Engineering,0.5
+2025-04,E185,D4,Libraries,1.0
+2025-04,E186,D6,Research,0.5
+2025-04,E187,D2,Engineering,1.0
+2025-04,E188,D2,Engineering,0.5
+2025-04,E189,D4,Libraries,1.0
+2025-04,E190,D3,Student Affairs,1.0
+2025-04,E191,D1,Arts & Sciences,1.0
+2025-04,E192,D3,Student Affairs,1.0
+2025-04,E193,D4,Libraries,0.5
+2025-04,E194,D1,Arts & Sciences,0.5
+2025-04,E195,D1,Arts & Sciences,1.0
+2025-04,E196,D1,Arts & Sciences,1.0
+2025-04,E197,D1,Arts & Sciences,1.0
+2025-04,E198,D1,Arts & Sciences,1.0
+2025-04,E199,D2,Engineering,0.75
+2025-04,E200,D4,Libraries,1.0
+2025-04,E201,D2,Engineering,1.0
+2025-04,E202,D3,Student Affairs,1.0
+2025-04,E203,D1,Arts & Sciences,0.5
+2025-04,E204,D1,Arts & Sciences,1.0
+2025-04,E205,D3,Student Affairs,1.0
+2025-04,E206,D6,Research,1.0
+2025-04,E207,D1,Arts & Sciences,0.5
+2025-05,E005,D3,Student Affairs,1.0
+2025-05,E006,D2,Engineering,0.75
+2025-05,E007,D3,Student Affairs,1.0
+2025-05,E008,D4,Libraries,1.0
+2025-05,E009,D2,Engineering,1.0
+2025-05,E010,D5,Finance,0.75
+2025-05,E011,D2,Engineering,1.0
+2025-05,E012,D5,Finance,1.0
+2025-05,E013,D6,Research,1.0
+2025-05,E014,D1,Arts & Sciences,1.0
+2025-05,E015,D6,Research,1.0
+2025-05,E016,D1,Arts & Sciences,1.0
+2025-05,E017,D3,Student Affairs,1.0
+2025-05,E018,D5,Finance,1.0
+2025-05,E019,D6,Research,1.0
+2025-05,E020,D5,Finance,0.75
+2025-05,E021,D3,Student Affairs,1.0
+2025-05,E022,D6,Research,1.0
+2025-05,E023,D5,Finance,1.0
+2025-05,E024,D6,Research,1.0
+2025-05,E025,D2,Engineering,1.0
+2025-05,E026,D3,Student Affairs,1.0
+2025-05,E027,D5,Finance,1.0
+2025-05,E028,D4,Libraries,1.0
+2025-05,E029,D4,Libraries,1.0
+2025-05,E030,D4,Libraries,1.0
+2025-05,E031,D1,Arts & Sciences,0.75
+2025-05,E032,D4,Libraries,1.0
+2025-05,E033,D1,Arts & Sciences,1.0
+2025-05,E034,D6,Research,0.5
+2025-05,E035,D1,Arts & Sciences,1.0
+2025-05,E036,D1,Arts & Sciences,1.0
+2025-05,E037,D5,Finance,1.0
+2025-05,E038,D6,Research,1.0
+2025-05,E039,D5,Finance,1.0
+2025-05,E040,D1,Arts & Sciences,0.75
+2025-05,E041,D6,Research,1.0
+2025-05,E042,D1,Arts & Sciences,0.5
+2025-05,E043,D3,Student Affairs,1.0
+2025-05,E044,D4,Libraries,1.0
+2025-05,E045,D6,Research,1.0
+2025-05,E046,D2,Engineering,1.0
+2025-05,E047,D1,Arts & Sciences,1.0
+2025-05,E048,D2,Engineering,0.5
+2025-05,E049,D5,Finance,0.5
+2025-05,E050,D1,Arts & Sciences,0.5
+2025-05,E051,D5,Finance,1.0
+2025-05,E052,D6,Research,0.5
+2025-05,E053,D5,Finance,1.0
+2025-05,E054,D1,Arts & Sciences,0.75
+2025-05,E055,D5,Finance,1.0
+2025-05,E056,D1,Arts & Sciences,0.5
+2025-05,E057,D6,Research,1.0
+2025-05,E058,D1,Arts & Sciences,1.0
+2025-05,E059,D4,Libraries,0.5
+2025-05,E060,D1,Arts & Sciences,1.0
+2025-05,E061,D5,Finance,1.0
+2025-05,E062,D2,Engineering,1.0
+2025-05,E063,D4,Libraries,0.75
+2025-05,E064,D2,Engineering,0.5
+2025-05,E065,D2,Engineering,1.0
+2025-05,E066,D3,Student Affairs,1.0
+2025-05,E067,D1,Arts & Sciences,1.0
+2025-05,E068,D1,Arts & Sciences,0.5
+2025-05,E069,D1,Arts & Sciences,0.5
+2025-05,E070,D1,Arts & Sciences,1.0
+2025-05,E071,D5,Finance,1.0
+2025-05,E072,D5,Finance,1.0
+2025-05,E073,D6,Research,1.0
+2025-05,E074,D3,Student Affairs,1.0
+2025-05,E075,D1,Arts & Sciences,1.0
+2025-05,E076,D1,Arts & Sciences,0.75
+2025-05,E077,D5,Finance,1.0
+2025-05,E078,D3,Student Affairs,1.0
+2025-05,E079,D2,Engineering,1.0
+2025-05,E080,D3,Student Affairs,0.5
+2025-05,E081,D6,Research,1.0
+2025-05,E082,D2,Engineering,1.0
+2025-05,E083,D5,Finance,1.0
+2025-05,E084,D3,Student Affairs,0.75
+2025-05,E085,D2,Engineering,1.0
+2025-05,E086,D5,Finance,1.0
+2025-05,E087,D6,Research,1.0
+2025-05,E088,D4,Libraries,0.5
+2025-05,E089,D1,Arts & Sciences,1.0
+2025-05,E090,D2,Engineering,0.5
+2025-05,E091,D1,Arts & Sciences,1.0
+2025-05,E092,D6,Research,1.0
+2025-05,E093,D4,Libraries,1.0
+2025-05,E094,D4,Libraries,1.0
+2025-05,E095,D6,Research,1.0
+2025-05,E096,D1,Arts & Sciences,1.0
+2025-05,E097,D3,Student Affairs,1.0
+2025-05,E098,D1,Arts & Sciences,1.0
+2025-05,E099,D1,Arts & Sciences,1.0
+2025-05,E100,D6,Research,1.0
+2025-05,E101,D3,Student Affairs,1.0
+2025-05,E102,D6,Research,1.0
+2025-05,E103,D1,Arts & Sciences,0.75
+2025-05,E104,D5,Finance,0.75
+2025-05,E105,D2,Engineering,1.0
+2025-05,E106,D1,Arts & Sciences,1.0
+2025-05,E107,D3,Student Affairs,1.0
+2025-05,E108,D2,Engineering,0.5
+2025-05,E109,D2,Engineering,1.0
+2025-05,E110,D2,Engineering,0.5
+2025-05,E111,D5,Finance,1.0
+2025-05,E112,D3,Student Affairs,1.0
+2025-05,E113,D6,Research,1.0
+2025-05,E114,D6,Research,1.0
+2025-05,E115,D1,Arts & Sciences,1.0
+2025-05,E116,D3,Student Affairs,1.0
+2025-05,E117,D6,Research,0.75
+2025-05,E118,D2,Engineering,1.0
+2025-05,E119,D3,Student Affairs,0.5
+2025-05,E120,D2,Engineering,1.0
+2025-05,E121,D5,Finance,1.0
+2025-05,E122,D1,Arts & Sciences,1.0
+2025-05,E123,D5,Finance,1.0
+2025-05,E124,D4,Libraries,0.75
+2025-05,E125,D2,Engineering,0.75
+2025-05,E126,D2,Engineering,0.75
+2025-05,E127,D2,Engineering,0.5
+2025-05,E128,D6,Research,1.0
+2025-05,E129,D2,Engineering,1.0
+2025-05,E130,D2,Engineering,1.0
+2025-05,E131,D1,Arts & Sciences,1.0
+2025-05,E132,D5,Finance,1.0
+2025-05,E133,D5,Finance,1.0
+2025-05,E134,D2,Engineering,0.5
+2025-05,E135,D2,Engineering,1.0
+2025-05,E136,D5,Finance,1.0
+2025-05,E137,D3,Student Affairs,1.0
+2025-05,E138,D1,Arts & Sciences,0.75
+2025-05,E139,D2,Engineering,1.0
+2025-05,E140,D6,Research,1.0
+2025-05,E141,D2,Engineering,1.0
+2025-05,E142,D3,Student Affairs,1.0
+2025-05,E143,D6,Research,1.0
+2025-05,E144,D4,Libraries,1.0
+2025-05,E145,D1,Arts & Sciences,1.0
+2025-05,E146,D2,Engineering,1.0
+2025-05,E147,D4,Libraries,1.0
+2025-05,E148,D4,Libraries,1.0
+2025-05,E149,D1,Arts & Sciences,0.75
+2025-05,E150,D6,Research,1.0
+2025-05,E151,D6,Research,1.0
+2025-05,E152,D3,Student Affairs,0.5
+2025-05,E153,D1,Arts & Sciences,1.0
+2025-05,E154,D6,Research,1.0
+2025-05,E155,D3,Student Affairs,1.0
+2025-05,E156,D2,Engineering,1.0
+2025-05,E157,D3,Student Affairs,0.75
+2025-05,E158,D2,Engineering,1.0
+2025-05,E159,D2,Engineering,0.75
+2025-05,E160,D3,Student Affairs,0.5
+2025-05,E161,D3,Student Affairs,1.0
+2025-05,E162,D1,Arts & Sciences,0.75
+2025-05,E163,D3,Student Affairs,0.5
+2025-05,E164,D5,Finance,1.0
+2025-05,E165,D5,Finance,1.0
+2025-05,E166,D5,Finance,0.75
+2025-05,E167,D4,Libraries,0.5
+2025-05,E168,D2,Engineering,0.5
+2025-05,E169,D1,Arts & Sciences,1.0
+2025-05,E170,D4,Libraries,1.0
+2025-05,E171,D5,Finance,1.0
+2025-05,E172,D2,Engineering,1.0
+2025-05,E173,D6,Research,0.5
+2025-05,E174,D2,Engineering,1.0
+2025-05,E175,D6,Research,0.5
+2025-05,E176,D3,Student Affairs,1.0
+2025-05,E177,D4,Libraries,1.0
+2025-05,E178,D1,Arts & Sciences,0.5
+2025-05,E179,D4,Libraries,1.0
+2025-05,E180,D5,Finance,1.0
+2025-05,E181,D5,Finance,1.0
+2025-05,E182,D3,Student Affairs,1.0
+2025-05,E183,D1,Arts & Sciences,1.0
+2025-05,E184,D2,Engineering,0.5
+2025-05,E185,D4,Libraries,1.0
+2025-05,E186,D6,Research,0.5
+2025-05,E187,D2,Engineering,1.0
+2025-05,E188,D2,Engineering,0.5
+2025-05,E189,D4,Libraries,1.0
+2025-05,E190,D3,Student Affairs,1.0
+2025-05,E191,D1,Arts & Sciences,1.0
+2025-05,E192,D3,Student Affairs,1.0
+2025-05,E193,D4,Libraries,0.5
+2025-05,E194,D1,Arts & Sciences,0.5
+2025-05,E195,D1,Arts & Sciences,1.0
+2025-05,E196,D1,Arts & Sciences,1.0
+2025-05,E197,D1,Arts & Sciences,1.0
+2025-05,E198,D1,Arts & Sciences,1.0
+2025-05,E199,D2,Engineering,0.75
+2025-05,E200,D4,Libraries,1.0
+2025-05,E201,D2,Engineering,1.0
+2025-05,E202,D3,Student Affairs,1.0
+2025-05,E203,D1,Arts & Sciences,0.5
+2025-05,E204,D1,Arts & Sciences,1.0
+2025-05,E205,D3,Student Affairs,1.0
+2025-05,E206,D6,Research,1.0
+2025-05,E207,D1,Arts & Sciences,0.5
+2025-05,E208,D6,Research,1.0
+2025-05,E209,D5,Finance,1.0
+2025-06,E008,D4,Libraries,1.0
+2025-06,E009,D2,Engineering,1.0
+2025-06,E010,D5,Finance,0.75
+2025-06,E011,D2,Engineering,1.0
+2025-06,E012,D5,Finance,1.0
+2025-06,E013,D6,Research,1.0
+2025-06,E014,D1,Arts & Sciences,1.0
+2025-06,E015,D6,Research,1.0
+2025-06,E016,D1,Arts & Sciences,1.0
+2025-06,E017,D3,Student Affairs,1.0
+2025-06,E018,D5,Finance,1.0
+2025-06,E019,D6,Research,1.0
+2025-06,E020,D5,Finance,0.75
+2025-06,E021,D3,Student Affairs,1.0
+2025-06,E022,D6,Research,1.0
+2025-06,E023,D5,Finance,1.0
+2025-06,E024,D6,Research,1.0
+2025-06,E025,D2,Engineering,1.0
+2025-06,E026,D3,Student Affairs,1.0
+2025-06,E027,D5,Finance,1.0
+2025-06,E028,D4,Libraries,1.0
+2025-06,E029,D4,Libraries,1.0
+2025-06,E030,D1,Arts & Sciences,1.0
+2025-06,E031,D1,Arts & Sciences,0.75
+2025-06,E032,D4,Libraries,1.0
+2025-06,E033,D1,Arts & Sciences,1.0
+2025-06,E034,D6,Research,0.5
+2025-06,E035,D1,Arts & Sciences,1.0
+2025-06,E036,D1,Arts & Sciences,1.0
+2025-06,E037,D5,Finance,1.0
+2025-06,E038,D6,Research,1.0
+2025-06,E039,D5,Finance,1.0
+2025-06,E040,D1,Arts & Sciences,0.75
+2025-06,E041,D6,Research,1.0
+2025-06,E042,D3,Student Affairs,0.5
+2025-06,E043,D3,Student Affairs,1.0
+2025-06,E044,D4,Libraries,1.0
+2025-06,E045,D6,Research,1.0
+2025-06,E046,D2,Engineering,1.0
+2025-06,E047,D1,Arts & Sciences,1.0
+2025-06,E048,D2,Engineering,0.5
+2025-06,E049,D5,Finance,0.5
+2025-06,E050,D1,Arts & Sciences,0.5
+2025-06,E051,D5,Finance,1.0
+2025-06,E052,D6,Research,0.5
+2025-06,E053,D5,Finance,1.0
+2025-06,E054,D1,Arts & Sciences,0.75
+2025-06,E055,D5,Finance,1.0
+2025-06,E056,D1,Arts & Sciences,0.5
+2025-06,E057,D6,Research,1.0
+2025-06,E058,D1,Arts & Sciences,1.0
+2025-06,E059,D4,Libraries,0.5
+2025-06,E060,D1,Arts & Sciences,1.0
+2025-06,E061,D5,Finance,1.0
+2025-06,E062,D2,Engineering,1.0
+2025-06,E063,D4,Libraries,0.75
+2025-06,E064,D2,Engineering,0.5
+2025-06,E065,D2,Engineering,1.0
+2025-06,E066,D3,Student Affairs,1.0
+2025-06,E067,D1,Arts & Sciences,1.0
+2025-06,E068,D1,Arts & Sciences,0.5
+2025-06,E069,D1,Arts & Sciences,0.5
+2025-06,E070,D1,Arts & Sciences,1.0
+2025-06,E071,D5,Finance,1.0
+2025-06,E072,D5,Finance,1.0
+2025-06,E073,D6,Research,1.0
+2025-06,E074,D3,Student Affairs,1.0
+2025-06,E075,D1,Arts & Sciences,1.0
+2025-06,E076,D1,Arts & Sciences,0.75
+2025-06,E077,D5,Finance,1.0
+2025-06,E078,D3,Student Affairs,1.0
+2025-06,E079,D2,Engineering,1.0
+2025-06,E080,D3,Student Affairs,0.5
+2025-06,E081,D6,Research,1.0
+2025-06,E082,D2,Engineering,1.0
+2025-06,E083,D5,Finance,1.0
+2025-06,E084,D3,Student Affairs,0.75
+2025-06,E085,D2,Engineering,1.0
+2025-06,E086,D5,Finance,1.0
+2025-06,E087,D6,Research,1.0
+2025-06,E088,D4,Libraries,0.5
+2025-06,E089,D1,Arts & Sciences,1.0
+2025-06,E090,D2,Engineering,0.5
+2025-06,E091,D1,Arts & Sciences,1.0
+2025-06,E092,D6,Research,1.0
+2025-06,E093,D4,Libraries,1.0
+2025-06,E094,D4,Libraries,1.0
+2025-06,E095,D6,Research,1.0
+2025-06,E096,D1,Arts & Sciences,1.0
+2025-06,E097,D3,Student Affairs,1.0
+2025-06,E098,D1,Arts & Sciences,1.0
+2025-06,E099,D1,Arts & Sciences,1.0
+2025-06,E100,D6,Research,1.0
+2025-06,E101,D3,Student Affairs,1.0
+2025-06,E102,D6,Research,1.0
+2025-06,E103,D1,Arts & Sciences,0.75
+2025-06,E104,D5,Finance,0.75
+2025-06,E105,D2,Engineering,1.0
+2025-06,E106,D1,Arts & Sciences,1.0
+2025-06,E107,D3,Student Affairs,1.0
+2025-06,E108,D2,Engineering,0.5
+2025-06,E109,D2,Engineering,1.0
+2025-06,E110,D2,Engineering,0.5
+2025-06,E111,D5,Finance,1.0
+2025-06,E112,D3,Student Affairs,1.0
+2025-06,E113,D6,Research,1.0
+2025-06,E114,D6,Research,1.0
+2025-06,E115,D1,Arts & Sciences,1.0
+2025-06,E116,D3,Student Affairs,1.0
+2025-06,E117,D6,Research,0.75
+2025-06,E118,D2,Engineering,1.0
+2025-06,E119,D3,Student Affairs,0.5
+2025-06,E120,D2,Engineering,1.0
+2025-06,E121,D5,Finance,1.0
+2025-06,E122,D1,Arts & Sciences,1.0
+2025-06,E123,D5,Finance,1.0
+2025-06,E124,D4,Libraries,0.75
+2025-06,E125,D2,Engineering,0.75
+2025-06,E126,D2,Engineering,0.75
+2025-06,E127,D2,Engineering,0.5
+2025-06,E128,D6,Research,1.0
+2025-06,E129,D2,Engineering,1.0
+2025-06,E130,D2,Engineering,1.0
+2025-06,E131,D1,Arts & Sciences,1.0
+2025-06,E132,D5,Finance,1.0
+2025-06,E133,D5,Finance,1.0
+2025-06,E134,D2,Engineering,0.5
+2025-06,E135,D2,Engineering,1.0
+2025-06,E136,D5,Finance,1.0
+2025-06,E137,D3,Student Affairs,1.0
+2025-06,E138,D1,Arts & Sciences,0.75
+2025-06,E139,D2,Engineering,1.0
+2025-06,E140,D6,Research,1.0
+2025-06,E141,D2,Engineering,1.0
+2025-06,E142,D3,Student Affairs,1.0
+2025-06,E143,D6,Research,1.0
+2025-06,E144,D4,Libraries,1.0
+2025-06,E145,D1,Arts & Sciences,1.0
+2025-06,E146,D2,Engineering,1.0
+2025-06,E147,D4,Libraries,1.0
+2025-06,E148,D4,Libraries,1.0
+2025-06,E149,D1,Arts & Sciences,0.75
+2025-06,E150,D6,Research,1.0
+2025-06,E151,D6,Research,1.0
+2025-06,E152,D3,Student Affairs,0.5
+2025-06,E153,D1,Arts & Sciences,1.0
+2025-06,E154,D6,Research,1.0
+2025-06,E155,D3,Student Affairs,1.0
+2025-06,E156,D2,Engineering,1.0
+2025-06,E157,D3,Student Affairs,0.75
+2025-06,E158,D2,Engineering,1.0
+2025-06,E159,D2,Engineering,0.75
+2025-06,E160,D3,Student Affairs,0.5
+2025-06,E161,D3,Student Affairs,1.0
+2025-06,E162,D1,Arts & Sciences,0.75
+2025-06,E163,D3,Student Affairs,0.5
+2025-06,E164,D5,Finance,1.0
+2025-06,E165,D5,Finance,1.0
+2025-06,E166,D5,Finance,0.75
+2025-06,E167,D4,Libraries,0.5
+2025-06,E168,D2,Engineering,0.5
+2025-06,E169,D1,Arts & Sciences,1.0
+2025-06,E170,D4,Libraries,1.0
+2025-06,E171,D5,Finance,1.0
+2025-06,E172,D2,Engineering,1.0
+2025-06,E173,D6,Research,0.5
+2025-06,E174,D2,Engineering,1.0
+2025-06,E175,D6,Research,0.5
+2025-06,E176,D3,Student Affairs,1.0
+2025-06,E177,D4,Libraries,1.0
+2025-06,E178,D1,Arts & Sciences,0.5
+2025-06,E179,D4,Libraries,1.0
+2025-06,E180,D5,Finance,1.0
+2025-06,E181,D5,Finance,1.0
+2025-06,E182,D3,Student Affairs,1.0
+2025-06,E183,D1,Arts & Sciences,1.0
+2025-06,E184,D2,Engineering,0.5
+2025-06,E185,D4,Libraries,1.0
+2025-06,E186,D6,Research,0.5
+2025-06,E187,D2,Engineering,1.0
+2025-06,E188,D2,Engineering,0.5
+2025-06,E189,D4,Libraries,1.0
+2025-06,E190,D3,Student Affairs,1.0
+2025-06,E191,D1,Arts & Sciences,1.0
+2025-06,E192,D3,Student Affairs,1.0
+2025-06,E193,D4,Libraries,0.5
+2025-06,E194,D1,Arts & Sciences,0.5
+2025-06,E195,D1,Arts & Sciences,1.0
+2025-06,E196,D1,Arts & Sciences,1.0
+2025-06,E197,D1,Arts & Sciences,1.0
+2025-06,E198,D1,Arts & Sciences,1.0
+2025-06,E199,D2,Engineering,0.75
+2025-06,E200,D4,Libraries,1.0
+2025-06,E201,D2,Engineering,1.0
+2025-06,E202,D3,Student Affairs,1.0
+2025-06,E203,D1,Arts & Sciences,0.5
+2025-06,E204,D1,Arts & Sciences,1.0
+2025-06,E205,D3,Student Affairs,1.0
+2025-06,E206,D6,Research,1.0
+2025-06,E207,D1,Arts & Sciences,0.5
+2025-06,E208,D6,Research,1.0
+2025-06,E209,D5,Finance,1.0
+2025-06,E210,D1,Arts & Sciences,0.5
+2025-06,E211,D1,Arts & Sciences,1.0
+2025-06,E212,D6,Research,1.0
+2025-06,E213,D1,Arts & Sciences,1.0
+2025-06,E214,D1,Arts & Sciences,1.0
+2025-06,E215,D6,Research,1.0
+2025-06,E216,D2,Engineering,1.0
+2025-07,E011,D2,Engineering,1.0
+2025-07,E012,D5,Finance,1.0
+2025-07,E013,D6,Research,1.0
+2025-07,E014,D1,Arts & Sciences,1.0
+2025-07,E015,D6,Research,1.0
+2025-07,E016,D1,Arts & Sciences,1.0
+2025-07,E017,D3,Student Affairs,1.0
+2025-07,E018,D5,Finance,1.0
+2025-07,E019,D6,Research,1.0
+2025-07,E020,D5,Finance,0.75
+2025-07,E021,D3,Student Affairs,1.0
+2025-07,E022,D6,Research,1.0
+2025-07,E023,D5,Finance,1.0
+2025-07,E024,D6,Research,1.0
+2025-07,E025,D2,Engineering,1.0
+2025-07,E026,D3,Student Affairs,1.0
+2025-07,E027,D5,Finance,1.0
+2025-07,E028,D4,Libraries,1.0
+2025-07,E029,D4,Libraries,1.0
+2025-07,E030,D1,Arts & Sciences,1.0
+2025-07,E031,D6,Research,0.75
+2025-07,E032,D4,Libraries,1.0
+2025-07,E033,D1,Arts & Sciences,1.0
+2025-07,E034,D6,Research,0.5
+2025-07,E035,D1,Arts & Sciences,1.0
+2025-07,E036,D1,Arts & Sciences,1.0
+2025-07,E037,D5,Finance,1.0
+2025-07,E038,D6,Research,1.0
+2025-07,E039,D5,Finance,1.0
+2025-07,E040,D1,Arts & Sciences,0.75
+2025-07,E041,D6,Research,1.0
+2025-07,E042,D3,Student Affairs,0.5
+2025-07,E043,D1,Arts & Sciences,1.0
+2025-07,E044,D4,Libraries,1.0
+2025-07,E045,D6,Research,1.0
+2025-07,E046,D2,Engineering,1.0
+2025-07,E047,D1,Arts & Sciences,1.0
+2025-07,E048,D2,Engineering,0.5
+2025-07,E049,D5,Finance,0.5
+2025-07,E050,D1,Arts & Sciences,0.5
+2025-07,E051,D5,Finance,1.0
+2025-07,E052,D6,Research,0.5
+2025-07,E053,D5,Finance,1.0
+2025-07,E054,D1,Arts & Sciences,0.75
+2025-07,E055,D5,Finance,1.0
+2025-07,E056,D1,Arts & Sciences,0.5
+2025-07,E057,D6,Research,1.0
+2025-07,E058,D1,Arts & Sciences,1.0
+2025-07,E059,D4,Libraries,0.5
+2025-07,E060,D1,Arts & Sciences,1.0
+2025-07,E061,D5,Finance,1.0
+2025-07,E062,D2,Engineering,1.0
+2025-07,E063,D4,Libraries,0.75
+2025-07,E064,D2,Engineering,0.5
+2025-07,E065,D2,Engineering,1.0
+2025-07,E066,D3,Student Affairs,1.0
+2025-07,E067,D1,Arts & Sciences,1.0
+2025-07,E068,D1,Arts & Sciences,0.5
+2025-07,E069,D1,Arts & Sciences,0.5
+2025-07,E070,D1,Arts & Sciences,1.0
+2025-07,E071,D5,Finance,1.0
+2025-07,E072,D5,Finance,1.0
+2025-07,E073,D6,Research,1.0
+2025-07,E074,D3,Student Affairs,1.0
+2025-07,E075,D1,Arts & Sciences,1.0
+2025-07,E076,D1,Arts & Sciences,0.75
+2025-07,E077,D5,Finance,1.0
+2025-07,E078,D3,Student Affairs,1.0
+2025-07,E079,D2,Engineering,1.0
+2025-07,E080,D3,Student Affairs,0.5
+2025-07,E081,D6,Research,1.0
+2025-07,E082,D2,Engineering,1.0
+2025-07,E083,D5,Finance,1.0
+2025-07,E084,D3,Student Affairs,0.75
+2025-07,E085,D2,Engineering,1.0
+2025-07,E086,D5,Finance,1.0
+2025-07,E087,D6,Research,1.0
+2025-07,E088,D4,Libraries,0.5
+2025-07,E089,D1,Arts & Sciences,1.0
+2025-07,E090,D2,Engineering,0.5
+2025-07,E091,D1,Arts & Sciences,1.0
+2025-07,E092,D6,Research,1.0
+2025-07,E093,D4,Libraries,1.0
+2025-07,E094,D4,Libraries,1.0
+2025-07,E095,D6,Research,1.0
+2025-07,E096,D1,Arts & Sciences,1.0
+2025-07,E097,D3,Student Affairs,1.0
+2025-07,E098,D1,Arts & Sciences,1.0
+2025-07,E099,D1,Arts & Sciences,1.0
+2025-07,E100,D6,Research,1.0
+2025-07,E101,D3,Student Affairs,1.0
+2025-07,E102,D6,Research,1.0
+2025-07,E103,D1,Arts & Sciences,0.75
+2025-07,E104,D5,Finance,0.75
+2025-07,E105,D2,Engineering,1.0
+2025-07,E106,D1,Arts & Sciences,1.0
+2025-07,E107,D3,Student Affairs,1.0
+2025-07,E108,D2,Engineering,0.5
+2025-07,E109,D2,Engineering,1.0
+2025-07,E110,D2,Engineering,0.5
+2025-07,E111,D5,Finance,1.0
+2025-07,E112,D3,Student Affairs,1.0
+2025-07,E113,D6,Research,1.0
+2025-07,E114,D6,Research,1.0
+2025-07,E115,D1,Arts & Sciences,1.0
+2025-07,E116,D3,Student Affairs,1.0
+2025-07,E117,D6,Research,0.75
+2025-07,E118,D2,Engineering,1.0
+2025-07,E119,D3,Student Affairs,0.5
+2025-07,E120,D2,Engineering,1.0
+2025-07,E121,D5,Finance,1.0
+2025-07,E122,D1,Arts & Sciences,1.0
+2025-07,E123,D5,Finance,1.0
+2025-07,E124,D4,Libraries,0.75
+2025-07,E125,D2,Engineering,0.75
+2025-07,E126,D2,Engineering,0.75
+2025-07,E127,D2,Engineering,0.5
+2025-07,E128,D6,Research,1.0
+2025-07,E129,D2,Engineering,1.0
+2025-07,E130,D2,Engineering,1.0
+2025-07,E131,D1,Arts & Sciences,1.0
+2025-07,E132,D5,Finance,1.0
+2025-07,E133,D5,Finance,1.0
+2025-07,E134,D2,Engineering,0.5
+2025-07,E135,D2,Engineering,1.0
+2025-07,E136,D5,Finance,1.0
+2025-07,E137,D3,Student Affairs,1.0
+2025-07,E138,D1,Arts & Sciences,0.75
+2025-07,E139,D2,Engineering,1.0
+2025-07,E140,D6,Research,1.0
+2025-07,E141,D2,Engineering,1.0
+2025-07,E142,D3,Student Affairs,1.0
+2025-07,E143,D6,Research,1.0
+2025-07,E144,D4,Libraries,1.0
+2025-07,E145,D1,Arts & Sciences,1.0
+2025-07,E146,D2,Engineering,1.0
+2025-07,E147,D4,Libraries,1.0
+2025-07,E148,D4,Libraries,1.0
+2025-07,E149,D1,Arts & Sciences,0.75
+2025-07,E150,D6,Research,1.0
+2025-07,E151,D6,Research,1.0
+2025-07,E152,D3,Student Affairs,0.5
+2025-07,E153,D1,Arts & Sciences,1.0
+2025-07,E154,D6,Research,1.0
+2025-07,E155,D3,Student Affairs,1.0
+2025-07,E156,D2,Engineering,1.0
+2025-07,E157,D3,Student Affairs,0.75
+2025-07,E158,D2,Engineering,1.0
+2025-07,E159,D2,Engineering,0.75
+2025-07,E160,D3,Student Affairs,0.5
+2025-07,E161,D3,Student Affairs,1.0
+2025-07,E162,D1,Arts & Sciences,0.75
+2025-07,E163,D3,Student Affairs,0.5
+2025-07,E164,D5,Finance,1.0
+2025-07,E165,D5,Finance,1.0
+2025-07,E166,D5,Finance,0.75
+2025-07,E167,D4,Libraries,0.5
+2025-07,E168,D2,Engineering,0.5
+2025-07,E169,D1,Arts & Sciences,1.0
+2025-07,E170,D4,Libraries,1.0
+2025-07,E171,D5,Finance,1.0
+2025-07,E172,D2,Engineering,1.0
+2025-07,E173,D6,Research,0.5
+2025-07,E174,D2,Engineering,1.0
+2025-07,E175,D6,Research,0.5
+2025-07,E176,D3,Student Affairs,1.0
+2025-07,E177,D4,Libraries,1.0
+2025-07,E178,D1,Arts & Sciences,0.5
+2025-07,E179,D4,Libraries,1.0
+2025-07,E180,D5,Finance,1.0
+2025-07,E181,D5,Finance,1.0
+2025-07,E182,D3,Student Affairs,1.0
+2025-07,E183,D1,Arts & Sciences,1.0
+2025-07,E184,D2,Engineering,0.5
+2025-07,E185,D4,Libraries,1.0
+2025-07,E186,D6,Research,0.5
+2025-07,E187,D2,Engineering,1.0
+2025-07,E188,D2,Engineering,0.5
+2025-07,E189,D4,Libraries,1.0
+2025-07,E190,D3,Student Affairs,1.0
+2025-07,E191,D1,Arts & Sciences,1.0
+2025-07,E192,D3,Student Affairs,1.0
+2025-07,E193,D4,Libraries,0.5
+2025-07,E194,D1,Arts & Sciences,0.5
+2025-07,E195,D1,Arts & Sciences,1.0
+2025-07,E196,D1,Arts & Sciences,1.0
+2025-07,E197,D1,Arts & Sciences,1.0
+2025-07,E198,D1,Arts & Sciences,1.0
+2025-07,E199,D2,Engineering,0.75
+2025-07,E200,D4,Libraries,1.0
+2025-07,E201,D2,Engineering,1.0
+2025-07,E202,D3,Student Affairs,1.0
+2025-07,E203,D1,Arts & Sciences,0.5
+2025-07,E204,D1,Arts & Sciences,1.0
+2025-07,E205,D3,Student Affairs,1.0
+2025-07,E206,D6,Research,1.0
+2025-07,E207,D1,Arts & Sciences,0.5
+2025-07,E208,D6,Research,1.0
+2025-07,E209,D5,Finance,1.0
+2025-07,E210,D1,Arts & Sciences,0.5
+2025-07,E211,D1,Arts & Sciences,1.0
+2025-07,E212,D6,Research,1.0
+2025-07,E213,D1,Arts & Sciences,1.0
+2025-07,E214,D1,Arts & Sciences,1.0
+2025-07,E215,D6,Research,1.0
+2025-07,E216,D2,Engineering,1.0
+2025-07,E217,D6,Research,1.0
+2025-07,E218,D5,Finance,1.0
+2025-07,E219,D2,Engineering,1.0
+2025-07,E220,D4,Libraries,1.0
+2025-07,E221,D4,Libraries,1.0
+2025-07,E222,D6,Research,1.0
+2025-07,E223,D2,Engineering,0.75
+2025-08,E015,D6,Research,1.0
+2025-08,E016,D1,Arts & Sciences,1.0
+2025-08,E017,D3,Student Affairs,1.0
+2025-08,E018,D5,Finance,1.0
+2025-08,E019,D6,Research,1.0
+2025-08,E020,D5,Finance,0.75
+2025-08,E021,D3,Student Affairs,1.0
+2025-08,E022,D6,Research,1.0
+2025-08,E023,D5,Finance,1.0
+2025-08,E024,D6,Research,1.0
+2025-08,E025,D2,Engineering,1.0
+2025-08,E026,D3,Student Affairs,1.0
+2025-08,E027,D5,Finance,1.0
+2025-08,E028,D4,Libraries,1.0
+2025-08,E029,D4,Libraries,1.0
+2025-08,E030,D1,Arts & Sciences,1.0
+2025-08,E031,D6,Research,0.75
+2025-08,E032,D6,Research,1.0
+2025-08,E033,D1,Arts & Sciences,1.0
+2025-08,E034,D6,Research,0.5
+2025-08,E035,D1,Arts & Sciences,1.0
+2025-08,E036,D1,Arts & Sciences,1.0
+2025-08,E037,D5,Finance,1.0
+2025-08,E038,D6,Research,1.0
+2025-08,E039,D5,Finance,1.0
+2025-08,E040,D1,Arts & Sciences,0.75
+2025-08,E041,D6,Research,1.0
+2025-08,E042,D3,Student Affairs,0.5
+2025-08,E043,D1,Arts & Sciences,1.0
+2025-08,E044,D5,Finance,1.0
+2025-08,E045,D6,Research,1.0
+2025-08,E046,D2,Engineering,1.0
+2025-08,E047,D1,Arts & Sciences,1.0
+2025-08,E048,D2,Engineering,0.5
+2025-08,E049,D5,Finance,0.5
+2025-08,E050,D1,Arts & Sciences,0.5
+2025-08,E051,D5,Finance,1.0
+2025-08,E052,D6,Research,0.5
+2025-08,E053,D5,Finance,1.0
+2025-08,E054,D1,Arts & Sciences,0.75
+2025-08,E055,D5,Finance,1.0
+2025-08,E056,D1,Arts & Sciences,0.5
+2025-08,E057,D6,Research,1.0
+2025-08,E058,D1,Arts & Sciences,1.0
+2025-08,E059,D4,Libraries,0.5
+2025-08,E060,D1,Arts & Sciences,1.0
+2025-08,E061,D5,Finance,1.0
+2025-08,E062,D2,Engineering,1.0
+2025-08,E063,D4,Libraries,0.75
+2025-08,E064,D2,Engineering,0.5
+2025-08,E065,D2,Engineering,1.0
+2025-08,E066,D3,Student Affairs,1.0
+2025-08,E067,D1,Arts & Sciences,1.0
+2025-08,E068,D1,Arts & Sciences,0.5
+2025-08,E069,D1,Arts & Sciences,0.5
+2025-08,E070,D1,Arts & Sciences,1.0
+2025-08,E071,D5,Finance,1.0
+2025-08,E072,D5,Finance,1.0
+2025-08,E073,D6,Research,1.0
+2025-08,E074,D3,Student Affairs,1.0
+2025-08,E075,D1,Arts & Sciences,1.0
+2025-08,E076,D1,Arts & Sciences,0.75
+2025-08,E077,D5,Finance,1.0
+2025-08,E078,D3,Student Affairs,1.0
+2025-08,E079,D2,Engineering,1.0
+2025-08,E080,D3,Student Affairs,0.5
+2025-08,E081,D6,Research,1.0
+2025-08,E082,D2,Engineering,1.0
+2025-08,E083,D5,Finance,1.0
+2025-08,E084,D3,Student Affairs,0.75
+2025-08,E085,D2,Engineering,1.0
+2025-08,E086,D5,Finance,1.0
+2025-08,E087,D6,Research,1.0
+2025-08,E088,D4,Libraries,0.5
+2025-08,E089,D1,Arts & Sciences,1.0
+2025-08,E090,D2,Engineering,0.5
+2025-08,E091,D1,Arts & Sciences,1.0
+2025-08,E092,D6,Research,1.0
+2025-08,E093,D4,Libraries,1.0
+2025-08,E094,D4,Libraries,1.0
+2025-08,E095,D6,Research,1.0
+2025-08,E096,D1,Arts & Sciences,1.0
+2025-08,E097,D3,Student Affairs,1.0
+2025-08,E098,D1,Arts & Sciences,1.0
+2025-08,E099,D1,Arts & Sciences,1.0
+2025-08,E100,D6,Research,1.0
+2025-08,E101,D3,Student Affairs,1.0
+2025-08,E102,D6,Research,1.0
+2025-08,E103,D1,Arts & Sciences,0.75
+2025-08,E104,D5,Finance,0.75
+2025-08,E105,D2,Engineering,1.0
+2025-08,E106,D1,Arts & Sciences,1.0
+2025-08,E107,D3,Student Affairs,1.0
+2025-08,E108,D2,Engineering,0.5
+2025-08,E109,D2,Engineering,1.0
+2025-08,E110,D2,Engineering,0.5
+2025-08,E111,D5,Finance,1.0
+2025-08,E112,D3,Student Affairs,1.0
+2025-08,E113,D6,Research,1.0
+2025-08,E114,D6,Research,1.0
+2025-08,E115,D1,Arts & Sciences,1.0
+2025-08,E116,D3,Student Affairs,1.0
+2025-08,E117,D6,Research,0.75
+2025-08,E118,D2,Engineering,1.0
+2025-08,E119,D3,Student Affairs,0.5
+2025-08,E120,D2,Engineering,1.0
+2025-08,E121,D5,Finance,1.0
+2025-08,E122,D1,Arts & Sciences,1.0
+2025-08,E123,D5,Finance,1.0
+2025-08,E124,D4,Libraries,0.75
+2025-08,E125,D2,Engineering,0.75
+2025-08,E126,D2,Engineering,0.75
+2025-08,E127,D2,Engineering,0.5
+2025-08,E128,D6,Research,1.0
+2025-08,E129,D2,Engineering,1.0
+2025-08,E130,D2,Engineering,1.0
+2025-08,E131,D1,Arts & Sciences,1.0
+2025-08,E132,D5,Finance,1.0
+2025-08,E133,D5,Finance,1.0
+2025-08,E134,D2,Engineering,0.5
+2025-08,E135,D2,Engineering,1.0
+2025-08,E136,D5,Finance,1.0
+2025-08,E137,D3,Student Affairs,1.0
+2025-08,E138,D1,Arts & Sciences,0.75
+2025-08,E139,D2,Engineering,1.0
+2025-08,E140,D6,Research,1.0
+2025-08,E141,D2,Engineering,1.0
+2025-08,E142,D3,Student Affairs,1.0
+2025-08,E143,D6,Research,1.0
+2025-08,E144,D4,Libraries,1.0
+2025-08,E145,D1,Arts & Sciences,1.0
+2025-08,E146,D2,Engineering,1.0
+2025-08,E147,D4,Libraries,1.0
+2025-08,E148,D4,Libraries,1.0
+2025-08,E149,D1,Arts & Sciences,0.75
+2025-08,E150,D6,Research,1.0
+2025-08,E151,D6,Research,1.0
+2025-08,E152,D3,Student Affairs,0.5
+2025-08,E153,D1,Arts & Sciences,1.0
+2025-08,E154,D6,Research,1.0
+2025-08,E155,D3,Student Affairs,1.0
+2025-08,E156,D2,Engineering,1.0
+2025-08,E157,D3,Student Affairs,0.75
+2025-08,E158,D2,Engineering,1.0
+2025-08,E159,D2,Engineering,0.75
+2025-08,E160,D3,Student Affairs,0.5
+2025-08,E161,D3,Student Affairs,1.0
+2025-08,E162,D1,Arts & Sciences,0.75
+2025-08,E163,D3,Student Affairs,0.5
+2025-08,E164,D5,Finance,1.0
+2025-08,E165,D5,Finance,1.0
+2025-08,E166,D5,Finance,0.75
+2025-08,E167,D4,Libraries,0.5
+2025-08,E168,D2,Engineering,0.5
+2025-08,E169,D1,Arts & Sciences,1.0
+2025-08,E170,D4,Libraries,1.0
+2025-08,E171,D5,Finance,1.0
+2025-08,E172,D2,Engineering,1.0
+2025-08,E173,D6,Research,0.5
+2025-08,E174,D2,Engineering,1.0
+2025-08,E175,D6,Research,0.5
+2025-08,E176,D3,Student Affairs,1.0
+2025-08,E177,D4,Libraries,1.0
+2025-08,E178,D1,Arts & Sciences,0.5
+2025-08,E179,D4,Libraries,1.0
+2025-08,E180,D5,Finance,1.0
+2025-08,E181,D5,Finance,1.0
+2025-08,E182,D3,Student Affairs,1.0
+2025-08,E183,D1,Arts & Sciences,1.0
+2025-08,E184,D2,Engineering,0.5
+2025-08,E185,D4,Libraries,1.0
+2025-08,E186,D6,Research,0.5
+2025-08,E187,D2,Engineering,1.0
+2025-08,E188,D2,Engineering,0.5
+2025-08,E189,D4,Libraries,1.0
+2025-08,E190,D3,Student Affairs,1.0
+2025-08,E191,D1,Arts & Sciences,1.0
+2025-08,E192,D3,Student Affairs,1.0
+2025-08,E193,D4,Libraries,0.5
+2025-08,E194,D1,Arts & Sciences,0.5
+2025-08,E195,D1,Arts & Sciences,1.0
+2025-08,E196,D1,Arts & Sciences,1.0
+2025-08,E197,D1,Arts & Sciences,1.0
+2025-08,E198,D1,Arts & Sciences,1.0
+2025-08,E199,D2,Engineering,0.75
+2025-08,E200,D4,Libraries,1.0
+2025-08,E201,D2,Engineering,1.0
+2025-08,E202,D3,Student Affairs,1.0
+2025-08,E203,D1,Arts & Sciences,0.5
+2025-08,E204,D1,Arts & Sciences,1.0
+2025-08,E205,D3,Student Affairs,1.0
+2025-08,E206,D6,Research,1.0
+2025-08,E207,D1,Arts & Sciences,0.5
+2025-08,E208,D6,Research,1.0
+2025-08,E209,D5,Finance,1.0
+2025-08,E210,D1,Arts & Sciences,0.5
+2025-08,E211,D1,Arts & Sciences,1.0
+2025-08,E212,D6,Research,1.0
+2025-08,E213,D1,Arts & Sciences,1.0
+2025-08,E214,D1,Arts & Sciences,1.0
+2025-08,E215,D6,Research,1.0
+2025-08,E216,D2,Engineering,1.0
+2025-08,E217,D6,Research,1.0
+2025-08,E218,D5,Finance,1.0
+2025-08,E219,D2,Engineering,1.0
+2025-08,E220,D4,Libraries,1.0
+2025-08,E221,D4,Libraries,1.0
+2025-08,E222,D6,Research,1.0
+2025-08,E223,D2,Engineering,0.75
+2025-08,E224,D4,Libraries,1.0
+2025-08,E225,D1,Arts & Sciences,1.0
+2025-09,E018,D5,Finance,1.0
+2025-09,E019,D6,Research,1.0
+2025-09,E020,D5,Finance,0.75
+2025-09,E021,D3,Student Affairs,1.0
+2025-09,E022,D6,Research,1.0
+2025-09,E023,D5,Finance,1.0
+2025-09,E024,D6,Research,1.0
+2025-09,E025,D2,Engineering,1.0
+2025-09,E026,D3,Student Affairs,1.0
+2025-09,E027,D5,Finance,1.0
+2025-09,E028,D4,Libraries,1.0
+2025-09,E029,D4,Libraries,1.0
+2025-09,E030,D1,Arts & Sciences,1.0
+2025-09,E031,D6,Research,0.75
+2025-09,E032,D6,Research,1.0
+2025-09,E033,D6,Research,1.0
+2025-09,E034,D6,Research,0.5
+2025-09,E035,D1,Arts & Sciences,1.0
+2025-09,E036,D1,Arts & Sciences,1.0
+2025-09,E037,D5,Finance,1.0
+2025-09,E038,D6,Research,1.0
+2025-09,E039,D5,Finance,1.0
+2025-09,E040,D1,Arts & Sciences,0.75
+2025-09,E041,D6,Research,1.0
+2025-09,E042,D3,Student Affairs,0.5
+2025-09,E043,D1,Arts & Sciences,1.0
+2025-09,E044,D5,Finance,1.0
+2025-09,E045,D3,Student Affairs,1.0
+2025-09,E046,D2,Engineering,1.0
+2025-09,E047,D1,Arts & Sciences,1.0
+2025-09,E048,D2,Engineering,0.5
+2025-09,E049,D5,Finance,0.5
+2025-09,E050,D1,Arts & Sciences,0.5
+2025-09,E051,D5,Finance,1.0
+2025-09,E052,D6,Research,0.5
+2025-09,E053,D5,Finance,1.0
+2025-09,E054,D1,Arts & Sciences,0.75
+2025-09,E055,D5,Finance,1.0
+2025-09,E056,D1,Arts & Sciences,0.5
+2025-09,E057,D6,Research,1.0
+2025-09,E058,D1,Arts & Sciences,1.0
+2025-09,E059,D4,Libraries,0.5
+2025-09,E060,D1,Arts & Sciences,1.0
+2025-09,E061,D5,Finance,1.0
+2025-09,E062,D2,Engineering,1.0
+2025-09,E063,D4,Libraries,0.75
+2025-09,E064,D2,Engineering,0.5
+2025-09,E065,D2,Engineering,1.0
+2025-09,E066,D3,Student Affairs,1.0
+2025-09,E067,D1,Arts & Sciences,1.0
+2025-09,E068,D1,Arts & Sciences,0.5
+2025-09,E069,D1,Arts & Sciences,0.5
+2025-09,E070,D1,Arts & Sciences,1.0
+2025-09,E071,D5,Finance,1.0
+2025-09,E072,D5,Finance,1.0
+2025-09,E073,D6,Research,1.0
+2025-09,E074,D3,Student Affairs,1.0
+2025-09,E075,D1,Arts & Sciences,1.0
+2025-09,E076,D1,Arts & Sciences,0.75
+2025-09,E077,D5,Finance,1.0
+2025-09,E078,D3,Student Affairs,1.0
+2025-09,E079,D2,Engineering,1.0
+2025-09,E080,D3,Student Affairs,0.5
+2025-09,E081,D6,Research,1.0
+2025-09,E082,D2,Engineering,1.0
+2025-09,E083,D5,Finance,1.0
+2025-09,E084,D3,Student Affairs,0.75
+2025-09,E085,D2,Engineering,1.0
+2025-09,E086,D5,Finance,1.0
+2025-09,E087,D6,Research,1.0
+2025-09,E088,D4,Libraries,0.5
+2025-09,E089,D1,Arts & Sciences,1.0
+2025-09,E090,D2,Engineering,0.5
+2025-09,E091,D1,Arts & Sciences,1.0
+2025-09,E092,D6,Research,1.0
+2025-09,E093,D4,Libraries,1.0
+2025-09,E094,D4,Libraries,1.0
+2025-09,E095,D6,Research,1.0
+2025-09,E096,D1,Arts & Sciences,1.0
+2025-09,E097,D3,Student Affairs,1.0
+2025-09,E098,D1,Arts & Sciences,1.0
+2025-09,E099,D1,Arts & Sciences,1.0
+2025-09,E100,D6,Research,1.0
+2025-09,E101,D3,Student Affairs,1.0
+2025-09,E102,D6,Research,1.0
+2025-09,E103,D1,Arts & Sciences,0.75
+2025-09,E104,D5,Finance,0.75
+2025-09,E105,D2,Engineering,1.0
+2025-09,E106,D1,Arts & Sciences,1.0
+2025-09,E107,D3,Student Affairs,1.0
+2025-09,E108,D2,Engineering,0.5
+2025-09,E109,D2,Engineering,1.0
+2025-09,E110,D2,Engineering,0.5
+2025-09,E111,D5,Finance,1.0
+2025-09,E112,D3,Student Affairs,1.0
+2025-09,E113,D6,Research,1.0
+2025-09,E114,D6,Research,1.0
+2025-09,E115,D1,Arts & Sciences,1.0
+2025-09,E116,D3,Student Affairs,1.0
+2025-09,E117,D6,Research,0.75
+2025-09,E118,D2,Engineering,1.0
+2025-09,E119,D3,Student Affairs,0.5
+2025-09,E120,D2,Engineering,1.0
+2025-09,E121,D5,Finance,1.0
+2025-09,E122,D1,Arts & Sciences,1.0
+2025-09,E123,D5,Finance,1.0
+2025-09,E124,D4,Libraries,0.75
+2025-09,E125,D2,Engineering,0.75
+2025-09,E126,D2,Engineering,0.75
+2025-09,E127,D2,Engineering,0.5
+2025-09,E128,D6,Research,1.0
+2025-09,E129,D2,Engineering,1.0
+2025-09,E130,D2,Engineering,1.0
+2025-09,E131,D1,Arts & Sciences,1.0
+2025-09,E132,D5,Finance,1.0
+2025-09,E133,D5,Finance,1.0
+2025-09,E134,D2,Engineering,0.5
+2025-09,E135,D2,Engineering,1.0
+2025-09,E136,D5,Finance,1.0
+2025-09,E137,D3,Student Affairs,1.0
+2025-09,E138,D1,Arts & Sciences,0.75
+2025-09,E139,D2,Engineering,1.0
+2025-09,E140,D6,Research,1.0
+2025-09,E141,D2,Engineering,1.0
+2025-09,E142,D3,Student Affairs,1.0
+2025-09,E143,D6,Research,1.0
+2025-09,E144,D4,Libraries,1.0
+2025-09,E145,D1,Arts & Sciences,1.0
+2025-09,E146,D2,Engineering,1.0
+2025-09,E147,D4,Libraries,1.0
+2025-09,E148,D4,Libraries,1.0
+2025-09,E149,D1,Arts & Sciences,0.75
+2025-09,E150,D6,Research,1.0
+2025-09,E151,D6,Research,1.0
+2025-09,E152,D3,Student Affairs,0.5
+2025-09,E153,D1,Arts & Sciences,1.0
+2025-09,E154,D6,Research,1.0
+2025-09,E155,D3,Student Affairs,1.0
+2025-09,E156,D2,Engineering,1.0
+2025-09,E157,D3,Student Affairs,0.75
+2025-09,E158,D2,Engineering,1.0
+2025-09,E159,D2,Engineering,0.75
+2025-09,E160,D3,Student Affairs,0.5
+2025-09,E161,D3,Student Affairs,1.0
+2025-09,E162,D1,Arts & Sciences,0.75
+2025-09,E163,D3,Student Affairs,0.5
+2025-09,E164,D5,Finance,1.0
+2025-09,E165,D5,Finance,1.0
+2025-09,E166,D5,Finance,0.75
+2025-09,E167,D4,Libraries,0.5
+2025-09,E168,D2,Engineering,0.5
+2025-09,E169,D1,Arts & Sciences,1.0
+2025-09,E170,D4,Libraries,1.0
+2025-09,E171,D5,Finance,1.0
+2025-09,E172,D2,Engineering,1.0
+2025-09,E173,D6,Research,0.5
+2025-09,E174,D2,Engineering,1.0
+2025-09,E175,D6,Research,0.5
+2025-09,E176,D3,Student Affairs,1.0
+2025-09,E177,D4,Libraries,1.0
+2025-09,E178,D1,Arts & Sciences,0.5
+2025-09,E179,D4,Libraries,1.0
+2025-09,E180,D5,Finance,1.0
+2025-09,E181,D5,Finance,1.0
+2025-09,E182,D3,Student Affairs,1.0
+2025-09,E183,D1,Arts & Sciences,1.0
+2025-09,E184,D2,Engineering,0.5
+2025-09,E185,D4,Libraries,1.0
+2025-09,E186,D6,Research,0.5
+2025-09,E187,D2,Engineering,1.0
+2025-09,E188,D2,Engineering,0.5
+2025-09,E189,D4,Libraries,1.0
+2025-09,E190,D3,Student Affairs,1.0
+2025-09,E191,D1,Arts & Sciences,1.0
+2025-09,E192,D3,Student Affairs,1.0
+2025-09,E193,D4,Libraries,0.5
+2025-09,E194,D1,Arts & Sciences,0.5
+2025-09,E195,D1,Arts & Sciences,1.0
+2025-09,E196,D1,Arts & Sciences,1.0
+2025-09,E197,D1,Arts & Sciences,1.0
+2025-09,E198,D1,Arts & Sciences,1.0
+2025-09,E199,D2,Engineering,0.75
+2025-09,E200,D4,Libraries,1.0
+2025-09,E201,D2,Engineering,1.0
+2025-09,E202,D3,Student Affairs,1.0
+2025-09,E203,D1,Arts & Sciences,0.5
+2025-09,E204,D1,Arts & Sciences,1.0
+2025-09,E205,D3,Student Affairs,1.0
+2025-09,E206,D6,Research,1.0
+2025-09,E207,D1,Arts & Sciences,0.5
+2025-09,E208,D6,Research,1.0
+2025-09,E209,D5,Finance,1.0
+2025-09,E210,D1,Arts & Sciences,0.5
+2025-09,E211,D1,Arts & Sciences,1.0
+2025-09,E212,D6,Research,1.0
+2025-09,E213,D1,Arts & Sciences,1.0
+2025-09,E214,D1,Arts & Sciences,1.0
+2025-09,E215,D6,Research,1.0
+2025-09,E216,D2,Engineering,1.0
+2025-09,E217,D6,Research,1.0
+2025-09,E218,D5,Finance,1.0
+2025-09,E219,D2,Engineering,1.0
+2025-09,E220,D4,Libraries,1.0
+2025-09,E221,D4,Libraries,1.0
+2025-09,E222,D6,Research,1.0
+2025-09,E223,D2,Engineering,0.75
+2025-09,E224,D4,Libraries,1.0
+2025-09,E225,D1,Arts & Sciences,1.0
+2025-09,E226,D4,Libraries,0.75
+2025-09,E227,D2,Engineering,0.5
+2025-09,E228,D1,Arts & Sciences,1.0
+2025-09,E229,D2,Engineering,1.0
+2025-10,E021,D3,Student Affairs,1.0
+2025-10,E022,D6,Research,1.0
+2025-10,E023,D5,Finance,1.0
+2025-10,E024,D6,Research,1.0
+2025-10,E025,D2,Engineering,1.0
+2025-10,E026,D3,Student Affairs,1.0
+2025-10,E027,D5,Finance,1.0
+2025-10,E028,D4,Libraries,1.0
+2025-10,E029,D4,Libraries,1.0
+2025-10,E030,D1,Arts & Sciences,1.0
+2025-10,E031,D6,Research,0.75
+2025-10,E032,D6,Research,1.0
+2025-10,E033,D6,Research,1.0
+2025-10,E034,D5,Finance,0.5
+2025-10,E035,D1,Arts & Sciences,1.0
+2025-10,E036,D1,Arts & Sciences,1.0
+2025-10,E037,D5,Finance,1.0
+2025-10,E038,D6,Research,1.0
+2025-10,E039,D5,Finance,1.0
+2025-10,E040,D1,Arts & Sciences,0.75
+2025-10,E041,D6,Research,1.0
+2025-10,E042,D3,Student Affairs,0.5
+2025-10,E043,D1,Arts & Sciences,1.0
+2025-10,E044,D5,Finance,1.0
+2025-10,E045,D3,Student Affairs,1.0
+2025-10,E046,D3,Student Affairs,1.0
+2025-10,E047,D1,Arts & Sciences,1.0
+2025-10,E048,D2,Engineering,0.5
+2025-10,E049,D5,Finance,0.5
+2025-10,E050,D1,Arts & Sciences,0.5
+2025-10,E051,D5,Finance,1.0
+2025-10,E052,D6,Research,0.5
+2025-10,E053,D5,Finance,1.0
+2025-10,E054,D1,Arts & Sciences,0.75
+2025-10,E055,D5,Finance,1.0
+2025-10,E056,D1,Arts & Sciences,0.5
+2025-10,E057,D6,Research,1.0
+2025-10,E058,D1,Arts & Sciences,1.0
+2025-10,E059,D4,Libraries,0.5
+2025-10,E060,D1,Arts & Sciences,1.0
+2025-10,E061,D5,Finance,1.0
+2025-10,E062,D2,Engineering,1.0
+2025-10,E063,D4,Libraries,0.75
+2025-10,E064,D2,Engineering,0.5
+2025-10,E065,D2,Engineering,1.0
+2025-10,E066,D3,Student Affairs,1.0
+2025-10,E067,D1,Arts & Sciences,1.0
+2025-10,E068,D1,Arts & Sciences,0.5
+2025-10,E069,D1,Arts & Sciences,0.5
+2025-10,E070,D1,Arts & Sciences,1.0
+2025-10,E071,D5,Finance,1.0
+2025-10,E072,D5,Finance,1.0
+2025-10,E073,D6,Research,1.0
+2025-10,E074,D3,Student Affairs,1.0
+2025-10,E075,D1,Arts & Sciences,1.0
+2025-10,E076,D1,Arts & Sciences,0.75
+2025-10,E077,D5,Finance,1.0
+2025-10,E078,D3,Student Affairs,1.0
+2025-10,E079,D2,Engineering,1.0
+2025-10,E080,D3,Student Affairs,0.5
+2025-10,E081,D6,Research,1.0
+2025-10,E082,D2,Engineering,1.0
+2025-10,E083,D5,Finance,1.0
+2025-10,E084,D3,Student Affairs,0.75
+2025-10,E085,D2,Engineering,1.0
+2025-10,E086,D5,Finance,1.0
+2025-10,E087,D6,Research,1.0
+2025-10,E088,D4,Libraries,0.5
+2025-10,E089,D1,Arts & Sciences,1.0
+2025-10,E090,D2,Engineering,0.5
+2025-10,E091,D1,Arts & Sciences,1.0
+2025-10,E092,D6,Research,1.0
+2025-10,E093,D4,Libraries,1.0
+2025-10,E094,D4,Libraries,1.0
+2025-10,E095,D6,Research,1.0
+2025-10,E096,D1,Arts & Sciences,1.0
+2025-10,E097,D3,Student Affairs,1.0
+2025-10,E098,D1,Arts & Sciences,1.0
+2025-10,E099,D1,Arts & Sciences,1.0
+2025-10,E100,D6,Research,1.0
+2025-10,E101,D3,Student Affairs,1.0
+2025-10,E102,D6,Research,1.0
+2025-10,E103,D1,Arts & Sciences,0.75
+2025-10,E104,D5,Finance,0.75
+2025-10,E105,D2,Engineering,1.0
+2025-10,E106,D1,Arts & Sciences,1.0
+2025-10,E107,D3,Student Affairs,1.0
+2025-10,E108,D2,Engineering,0.5
+2025-10,E109,D2,Engineering,1.0
+2025-10,E110,D2,Engineering,0.5
+2025-10,E111,D5,Finance,1.0
+2025-10,E112,D3,Student Affairs,1.0
+2025-10,E113,D6,Research,1.0
+2025-10,E114,D6,Research,1.0
+2025-10,E115,D1,Arts & Sciences,1.0
+2025-10,E116,D3,Student Affairs,1.0
+2025-10,E117,D6,Research,0.75
+2025-10,E118,D2,Engineering,1.0
+2025-10,E119,D3,Student Affairs,0.5
+2025-10,E120,D2,Engineering,1.0
+2025-10,E121,D5,Finance,1.0
+2025-10,E122,D1,Arts & Sciences,1.0
+2025-10,E123,D5,Finance,1.0
+2025-10,E124,D4,Libraries,0.75
+2025-10,E125,D2,Engineering,0.75
+2025-10,E126,D2,Engineering,0.75
+2025-10,E127,D2,Engineering,0.5
+2025-10,E128,D6,Research,1.0
+2025-10,E129,D2,Engineering,1.0
+2025-10,E130,D2,Engineering,1.0
+2025-10,E131,D1,Arts & Sciences,1.0
+2025-10,E132,D5,Finance,1.0
+2025-10,E133,D5,Finance,1.0
+2025-10,E134,D2,Engineering,0.5
+2025-10,E135,D2,Engineering,1.0
+2025-10,E136,D5,Finance,1.0
+2025-10,E137,D3,Student Affairs,1.0
+2025-10,E138,D1,Arts & Sciences,0.75
+2025-10,E139,D2,Engineering,1.0
+2025-10,E140,D6,Research,1.0
+2025-10,E141,D2,Engineering,1.0
+2025-10,E142,D3,Student Affairs,1.0
+2025-10,E143,D6,Research,1.0
+2025-10,E144,D4,Libraries,1.0
+2025-10,E145,D1,Arts & Sciences,1.0
+2025-10,E146,D2,Engineering,1.0
+2025-10,E147,D4,Libraries,1.0
+2025-10,E148,D4,Libraries,1.0
+2025-10,E149,D1,Arts & Sciences,0.75
+2025-10,E150,D6,Research,1.0
+2025-10,E151,D6,Research,1.0
+2025-10,E152,D3,Student Affairs,0.5
+2025-10,E153,D1,Arts & Sciences,1.0
+2025-10,E154,D6,Research,1.0
+2025-10,E155,D3,Student Affairs,1.0
+2025-10,E156,D2,Engineering,1.0
+2025-10,E157,D3,Student Affairs,0.75
+2025-10,E158,D2,Engineering,1.0
+2025-10,E159,D2,Engineering,0.75
+2025-10,E160,D3,Student Affairs,0.5
+2025-10,E161,D3,Student Affairs,1.0
+2025-10,E162,D1,Arts & Sciences,0.75
+2025-10,E163,D3,Student Affairs,0.5
+2025-10,E164,D5,Finance,1.0
+2025-10,E165,D5,Finance,1.0
+2025-10,E166,D5,Finance,0.75
+2025-10,E167,D4,Libraries,0.5
+2025-10,E168,D2,Engineering,0.5
+2025-10,E169,D1,Arts & Sciences,1.0
+2025-10,E170,D4,Libraries,1.0
+2025-10,E171,D5,Finance,1.0
+2025-10,E172,D2,Engineering,1.0
+2025-10,E173,D6,Research,0.5
+2025-10,E174,D2,Engineering,1.0
+2025-10,E175,D6,Research,0.5
+2025-10,E176,D3,Student Affairs,1.0
+2025-10,E177,D4,Libraries,1.0
+2025-10,E178,D1,Arts & Sciences,0.5
+2025-10,E179,D4,Libraries,1.0
+2025-10,E180,D5,Finance,1.0
+2025-10,E181,D5,Finance,1.0
+2025-10,E182,D3,Student Affairs,1.0
+2025-10,E183,D1,Arts & Sciences,1.0
+2025-10,E184,D2,Engineering,0.5
+2025-10,E185,D4,Libraries,1.0
+2025-10,E186,D6,Research,0.5
+2025-10,E187,D2,Engineering,1.0
+2025-10,E188,D2,Engineering,0.5
+2025-10,E189,D4,Libraries,1.0
+2025-10,E190,D3,Student Affairs,1.0
+2025-10,E191,D1,Arts & Sciences,1.0
+2025-10,E192,D3,Student Affairs,1.0
+2025-10,E193,D4,Libraries,0.5
+2025-10,E194,D1,Arts & Sciences,0.5
+2025-10,E195,D1,Arts & Sciences,1.0
+2025-10,E196,D1,Arts & Sciences,1.0
+2025-10,E197,D1,Arts & Sciences,1.0
+2025-10,E198,D1,Arts & Sciences,1.0
+2025-10,E199,D2,Engineering,0.75
+2025-10,E200,D4,Libraries,1.0
+2025-10,E201,D2,Engineering,1.0
+2025-10,E202,D3,Student Affairs,1.0
+2025-10,E203,D1,Arts & Sciences,0.5
+2025-10,E204,D1,Arts & Sciences,1.0
+2025-10,E205,D3,Student Affairs,1.0
+2025-10,E206,D6,Research,1.0
+2025-10,E207,D1,Arts & Sciences,0.5
+2025-10,E208,D6,Research,1.0
+2025-10,E209,D5,Finance,1.0
+2025-10,E210,D1,Arts & Sciences,0.5
+2025-10,E211,D1,Arts & Sciences,1.0
+2025-10,E212,D6,Research,1.0
+2025-10,E213,D1,Arts & Sciences,1.0
+2025-10,E214,D1,Arts & Sciences,1.0
+2025-10,E215,D6,Research,1.0
+2025-10,E216,D2,Engineering,1.0
+2025-10,E217,D6,Research,1.0
+2025-10,E218,D5,Finance,1.0
+2025-10,E219,D2,Engineering,1.0
+2025-10,E220,D4,Libraries,1.0
+2025-10,E221,D4,Libraries,1.0
+2025-10,E222,D6,Research,1.0
+2025-10,E223,D2,Engineering,0.75
+2025-10,E224,D4,Libraries,1.0
+2025-10,E225,D1,Arts & Sciences,1.0
+2025-10,E226,D4,Libraries,0.75
+2025-10,E227,D2,Engineering,0.5
+2025-10,E228,D1,Arts & Sciences,1.0
+2025-10,E229,D2,Engineering,1.0
+2025-10,E230,D5,Finance,0.5
+2025-10,E231,D1,Arts & Sciences,1.0
+2025-11,E023,D5,Finance,1.0
+2025-11,E024,D6,Research,1.0
+2025-11,E025,D2,Engineering,1.0
+2025-11,E026,D3,Student Affairs,1.0
+2025-11,E027,D5,Finance,1.0
+2025-11,E028,D4,Libraries,1.0
+2025-11,E029,D4,Libraries,1.0
+2025-11,E030,D1,Arts & Sciences,1.0
+2025-11,E031,D6,Research,0.75
+2025-11,E032,D6,Research,1.0
+2025-11,E033,D6,Research,1.0
+2025-11,E034,D5,Finance,0.5
+2025-11,E035,D5,Finance,1.0
+2025-11,E036,D1,Arts & Sciences,1.0
+2025-11,E037,D5,Finance,1.0
+2025-11,E038,D6,Research,1.0
+2025-11,E039,D5,Finance,1.0
+2025-11,E040,D1,Arts & Sciences,0.75
+2025-11,E041,D6,Research,1.0
+2025-11,E042,D3,Student Affairs,0.5
+2025-11,E043,D1,Arts & Sciences,1.0
+2025-11,E044,D5,Finance,1.0
+2025-11,E045,D3,Student Affairs,1.0
+2025-11,E046,D3,Student Affairs,1.0
+2025-11,E047,D4,Libraries,1.0
+2025-11,E048,D2,Engineering,0.5
+2025-11,E049,D5,Finance,0.5
+2025-11,E050,D1,Arts & Sciences,0.5
+2025-11,E051,D5,Finance,1.0
+2025-11,E052,D6,Research,0.5
+2025-11,E053,D5,Finance,1.0
+2025-11,E054,D1,Arts & Sciences,0.75
+2025-11,E055,D5,Finance,1.0
+2025-11,E056,D1,Arts & Sciences,0.5
+2025-11,E057,D6,Research,1.0
+2025-11,E058,D1,Arts & Sciences,1.0
+2025-11,E059,D4,Libraries,0.5
+2025-11,E060,D1,Arts & Sciences,1.0
+2025-11,E061,D5,Finance,1.0
+2025-11,E062,D2,Engineering,1.0
+2025-11,E063,D4,Libraries,0.75
+2025-11,E064,D2,Engineering,0.5
+2025-11,E065,D2,Engineering,1.0
+2025-11,E066,D3,Student Affairs,1.0
+2025-11,E067,D1,Arts & Sciences,1.0
+2025-11,E068,D1,Arts & Sciences,0.5
+2025-11,E069,D1,Arts & Sciences,0.5
+2025-11,E070,D1,Arts & Sciences,1.0
+2025-11,E071,D5,Finance,1.0
+2025-11,E072,D5,Finance,1.0
+2025-11,E073,D6,Research,1.0
+2025-11,E074,D3,Student Affairs,1.0
+2025-11,E075,D1,Arts & Sciences,1.0
+2025-11,E076,D1,Arts & Sciences,0.75
+2025-11,E077,D5,Finance,1.0
+2025-11,E078,D3,Student Affairs,1.0
+2025-11,E079,D2,Engineering,1.0
+2025-11,E080,D3,Student Affairs,0.5
+2025-11,E081,D6,Research,1.0
+2025-11,E082,D2,Engineering,1.0
+2025-11,E083,D5,Finance,1.0
+2025-11,E084,D3,Student Affairs,0.75
+2025-11,E085,D2,Engineering,1.0
+2025-11,E086,D5,Finance,1.0
+2025-11,E087,D6,Research,1.0
+2025-11,E088,D4,Libraries,0.5
+2025-11,E089,D1,Arts & Sciences,1.0
+2025-11,E090,D2,Engineering,0.5
+2025-11,E091,D1,Arts & Sciences,1.0
+2025-11,E092,D6,Research,1.0
+2025-11,E093,D4,Libraries,1.0
+2025-11,E094,D4,Libraries,1.0
+2025-11,E095,D6,Research,1.0
+2025-11,E096,D1,Arts & Sciences,1.0
+2025-11,E097,D3,Student Affairs,1.0
+2025-11,E098,D1,Arts & Sciences,1.0
+2025-11,E099,D1,Arts & Sciences,1.0
+2025-11,E100,D6,Research,1.0
+2025-11,E101,D3,Student Affairs,1.0
+2025-11,E102,D6,Research,1.0
+2025-11,E103,D1,Arts & Sciences,0.75
+2025-11,E104,D5,Finance,0.75
+2025-11,E105,D2,Engineering,1.0
+2025-11,E106,D1,Arts & Sciences,1.0
+2025-11,E107,D3,Student Affairs,1.0
+2025-11,E108,D2,Engineering,0.5
+2025-11,E109,D2,Engineering,1.0
+2025-11,E110,D2,Engineering,0.5
+2025-11,E111,D5,Finance,1.0
+2025-11,E112,D3,Student Affairs,1.0
+2025-11,E113,D6,Research,1.0
+2025-11,E114,D6,Research,1.0
+2025-11,E115,D1,Arts & Sciences,1.0
+2025-11,E116,D3,Student Affairs,1.0
+2025-11,E117,D6,Research,0.75
+2025-11,E118,D2,Engineering,1.0
+2025-11,E119,D3,Student Affairs,0.5
+2025-11,E120,D2,Engineering,1.0
+2025-11,E121,D5,Finance,1.0
+2025-11,E122,D1,Arts & Sciences,1.0
+2025-11,E123,D5,Finance,1.0
+2025-11,E124,D4,Libraries,0.75
+2025-11,E125,D2,Engineering,0.75
+2025-11,E126,D2,Engineering,0.75
+2025-11,E127,D2,Engineering,0.5
+2025-11,E128,D6,Research,1.0
+2025-11,E129,D2,Engineering,1.0
+2025-11,E130,D2,Engineering,1.0
+2025-11,E131,D1,Arts & Sciences,1.0
+2025-11,E132,D5,Finance,1.0
+2025-11,E133,D5,Finance,1.0
+2025-11,E134,D2,Engineering,0.5
+2025-11,E135,D2,Engineering,1.0
+2025-11,E136,D5,Finance,1.0
+2025-11,E137,D3,Student Affairs,1.0
+2025-11,E138,D1,Arts & Sciences,0.75
+2025-11,E139,D2,Engineering,1.0
+2025-11,E140,D6,Research,1.0
+2025-11,E141,D2,Engineering,1.0
+2025-11,E142,D3,Student Affairs,1.0
+2025-11,E143,D6,Research,1.0
+2025-11,E144,D4,Libraries,1.0
+2025-11,E145,D1,Arts & Sciences,1.0
+2025-11,E146,D2,Engineering,1.0
+2025-11,E147,D4,Libraries,1.0
+2025-11,E148,D4,Libraries,1.0
+2025-11,E149,D1,Arts & Sciences,0.75
+2025-11,E150,D6,Research,1.0
+2025-11,E151,D6,Research,1.0
+2025-11,E152,D3,Student Affairs,0.5
+2025-11,E153,D1,Arts & Sciences,1.0
+2025-11,E154,D6,Research,1.0
+2025-11,E155,D3,Student Affairs,1.0
+2025-11,E156,D2,Engineering,1.0
+2025-11,E157,D3,Student Affairs,0.75
+2025-11,E158,D2,Engineering,1.0
+2025-11,E159,D2,Engineering,0.75
+2025-11,E160,D3,Student Affairs,0.5
+2025-11,E161,D3,Student Affairs,1.0
+2025-11,E162,D1,Arts & Sciences,0.75
+2025-11,E163,D3,Student Affairs,0.5
+2025-11,E164,D5,Finance,1.0
+2025-11,E165,D5,Finance,1.0
+2025-11,E166,D5,Finance,0.75
+2025-11,E167,D4,Libraries,0.5
+2025-11,E168,D2,Engineering,0.5
+2025-11,E169,D1,Arts & Sciences,1.0
+2025-11,E170,D4,Libraries,1.0
+2025-11,E171,D5,Finance,1.0
+2025-11,E172,D2,Engineering,1.0
+2025-11,E173,D6,Research,0.5
+2025-11,E174,D2,Engineering,1.0
+2025-11,E175,D6,Research,0.5
+2025-11,E176,D3,Student Affairs,1.0
+2025-11,E177,D4,Libraries,1.0
+2025-11,E178,D1,Arts & Sciences,0.5
+2025-11,E179,D4,Libraries,1.0
+2025-11,E180,D5,Finance,1.0
+2025-11,E181,D5,Finance,1.0
+2025-11,E182,D3,Student Affairs,1.0
+2025-11,E183,D1,Arts & Sciences,1.0
+2025-11,E184,D2,Engineering,0.5
+2025-11,E185,D4,Libraries,1.0
+2025-11,E186,D6,Research,0.5
+2025-11,E187,D2,Engineering,1.0
+2025-11,E188,D2,Engineering,0.5
+2025-11,E189,D4,Libraries,1.0
+2025-11,E190,D3,Student Affairs,1.0
+2025-11,E191,D1,Arts & Sciences,1.0
+2025-11,E192,D3,Student Affairs,1.0
+2025-11,E193,D4,Libraries,0.5
+2025-11,E194,D1,Arts & Sciences,0.5
+2025-11,E195,D1,Arts & Sciences,1.0
+2025-11,E196,D1,Arts & Sciences,1.0
+2025-11,E197,D1,Arts & Sciences,1.0
+2025-11,E198,D1,Arts & Sciences,1.0
+2025-11,E199,D2,Engineering,0.75
+2025-11,E200,D4,Libraries,1.0
+2025-11,E201,D2,Engineering,1.0
+2025-11,E202,D3,Student Affairs,1.0
+2025-11,E203,D1,Arts & Sciences,0.5
+2025-11,E204,D1,Arts & Sciences,1.0
+2025-11,E205,D3,Student Affairs,1.0
+2025-11,E206,D6,Research,1.0
+2025-11,E207,D1,Arts & Sciences,0.5
+2025-11,E208,D6,Research,1.0
+2025-11,E209,D5,Finance,1.0
+2025-11,E210,D1,Arts & Sciences,0.5
+2025-11,E211,D1,Arts & Sciences,1.0
+2025-11,E212,D6,Research,1.0
+2025-11,E213,D1,Arts & Sciences,1.0
+2025-11,E214,D1,Arts & Sciences,1.0
+2025-11,E215,D6,Research,1.0
+2025-11,E216,D2,Engineering,1.0
+2025-11,E217,D6,Research,1.0
+2025-11,E218,D5,Finance,1.0
+2025-11,E219,D2,Engineering,1.0
+2025-11,E220,D4,Libraries,1.0
+2025-11,E221,D4,Libraries,1.0
+2025-11,E222,D6,Research,1.0
+2025-11,E223,D2,Engineering,0.75
+2025-11,E224,D4,Libraries,1.0
+2025-11,E225,D1,Arts & Sciences,1.0
+2025-11,E226,D4,Libraries,0.75
+2025-11,E227,D2,Engineering,0.5
+2025-11,E228,D1,Arts & Sciences,1.0
+2025-11,E229,D2,Engineering,1.0
+2025-11,E230,D5,Finance,0.5
+2025-11,E231,D1,Arts & Sciences,1.0
+2025-11,E232,D2,Engineering,1.0
+2025-11,E233,D1,Arts & Sciences,1.0
+2025-11,E234,D6,Research,1.0
+2025-12,E025,D2,Engineering,1.0
+2025-12,E026,D3,Student Affairs,1.0
+2025-12,E027,D5,Finance,1.0
+2025-12,E028,D4,Libraries,1.0
+2025-12,E029,D4,Libraries,1.0
+2025-12,E030,D1,Arts & Sciences,1.0
+2025-12,E031,D6,Research,0.75
+2025-12,E032,D6,Research,1.0
+2025-12,E033,D6,Research,1.0
+2025-12,E034,D5,Finance,0.5
+2025-12,E035,D5,Finance,1.0
+2025-12,E036,D6,Research,1.0
+2025-12,E037,D5,Finance,1.0
+2025-12,E038,D6,Research,1.0
+2025-12,E039,D5,Finance,1.0
+2025-12,E040,D1,Arts & Sciences,0.75
+2025-12,E041,D6,Research,1.0
+2025-12,E042,D3,Student Affairs,0.5
+2025-12,E043,D1,Arts & Sciences,1.0
+2025-12,E044,D5,Finance,1.0
+2025-12,E045,D3,Student Affairs,1.0
+2025-12,E046,D3,Student Affairs,1.0
+2025-12,E047,D4,Libraries,1.0
+2025-12,E048,D4,Libraries,0.5
+2025-12,E049,D5,Finance,0.5
+2025-12,E050,D1,Arts & Sciences,0.5
+2025-12,E051,D5,Finance,1.0
+2025-12,E052,D6,Research,0.5
+2025-12,E053,D5,Finance,1.0
+2025-12,E054,D1,Arts & Sciences,0.75
+2025-12,E055,D5,Finance,1.0
+2025-12,E056,D1,Arts & Sciences,0.5
+2025-12,E057,D6,Research,1.0
+2025-12,E058,D1,Arts & Sciences,1.0
+2025-12,E059,D4,Libraries,0.5
+2025-12,E060,D1,Arts & Sciences,1.0
+2025-12,E061,D5,Finance,1.0
+2025-12,E062,D2,Engineering,1.0
+2025-12,E063,D4,Libraries,0.75
+2025-12,E064,D2,Engineering,0.5
+2025-12,E065,D2,Engineering,1.0
+2025-12,E066,D3,Student Affairs,1.0
+2025-12,E067,D1,Arts & Sciences,1.0
+2025-12,E068,D1,Arts & Sciences,0.5
+2025-12,E069,D1,Arts & Sciences,0.5
+2025-12,E070,D1,Arts & Sciences,1.0
+2025-12,E071,D5,Finance,1.0
+2025-12,E072,D5,Finance,1.0
+2025-12,E073,D6,Research,1.0
+2025-12,E074,D3,Student Affairs,1.0
+2025-12,E075,D1,Arts & Sciences,1.0
+2025-12,E076,D1,Arts & Sciences,0.75
+2025-12,E077,D5,Finance,1.0
+2025-12,E078,D3,Student Affairs,1.0
+2025-12,E079,D2,Engineering,1.0
+2025-12,E080,D3,Student Affairs,0.5
+2025-12,E081,D6,Research,1.0
+2025-12,E082,D2,Engineering,1.0
+2025-12,E083,D5,Finance,1.0
+2025-12,E084,D3,Student Affairs,0.75
+2025-12,E085,D2,Engineering,1.0
+2025-12,E086,D5,Finance,1.0
+2025-12,E087,D6,Research,1.0
+2025-12,E088,D4,Libraries,0.5
+2025-12,E089,D1,Arts & Sciences,1.0
+2025-12,E090,D2,Engineering,0.5
+2025-12,E091,D1,Arts & Sciences,1.0
+2025-12,E092,D6,Research,1.0
+2025-12,E093,D4,Libraries,1.0
+2025-12,E094,D4,Libraries,1.0
+2025-12,E095,D6,Research,1.0
+2025-12,E096,D1,Arts & Sciences,1.0
+2025-12,E097,D3,Student Affairs,1.0
+2025-12,E098,D1,Arts & Sciences,1.0
+2025-12,E099,D1,Arts & Sciences,1.0
+2025-12,E100,D6,Research,1.0
+2025-12,E101,D3,Student Affairs,1.0
+2025-12,E102,D6,Research,1.0
+2025-12,E103,D1,Arts & Sciences,0.75
+2025-12,E104,D5,Finance,0.75
+2025-12,E105,D2,Engineering,1.0
+2025-12,E106,D1,Arts & Sciences,1.0
+2025-12,E107,D3,Student Affairs,1.0
+2025-12,E108,D2,Engineering,0.5
+2025-12,E109,D2,Engineering,1.0
+2025-12,E110,D2,Engineering,0.5
+2025-12,E111,D5,Finance,1.0
+2025-12,E112,D3,Student Affairs,1.0
+2025-12,E113,D6,Research,1.0
+2025-12,E114,D6,Research,1.0
+2025-12,E115,D1,Arts & Sciences,1.0
+2025-12,E116,D3,Student Affairs,1.0
+2025-12,E117,D6,Research,0.75
+2025-12,E118,D2,Engineering,1.0
+2025-12,E119,D3,Student Affairs,0.5
+2025-12,E120,D2,Engineering,1.0
+2025-12,E121,D5,Finance,1.0
+2025-12,E122,D1,Arts & Sciences,1.0
+2025-12,E123,D5,Finance,1.0
+2025-12,E124,D4,Libraries,0.75
+2025-12,E125,D2,Engineering,0.75
+2025-12,E126,D2,Engineering,0.75
+2025-12,E127,D2,Engineering,0.5
+2025-12,E128,D6,Research,1.0
+2025-12,E129,D2,Engineering,1.0
+2025-12,E130,D2,Engineering,1.0
+2025-12,E131,D1,Arts & Sciences,1.0
+2025-12,E132,D5,Finance,1.0
+2025-12,E133,D5,Finance,1.0
+2025-12,E134,D2,Engineering,0.5
+2025-12,E135,D2,Engineering,1.0
+2025-12,E136,D5,Finance,1.0
+2025-12,E137,D3,Student Affairs,1.0
+2025-12,E138,D1,Arts & Sciences,0.75
+2025-12,E139,D2,Engineering,1.0
+2025-12,E140,D6,Research,1.0
+2025-12,E141,D2,Engineering,1.0
+2025-12,E142,D3,Student Affairs,1.0
+2025-12,E143,D6,Research,1.0
+2025-12,E144,D4,Libraries,1.0
+2025-12,E145,D1,Arts & Sciences,1.0
+2025-12,E146,D2,Engineering,1.0
+2025-12,E147,D4,Libraries,1.0
+2025-12,E148,D4,Libraries,1.0
+2025-12,E149,D1,Arts & Sciences,0.75
+2025-12,E150,D6,Research,1.0
+2025-12,E151,D6,Research,1.0
+2025-12,E152,D3,Student Affairs,0.5
+2025-12,E153,D1,Arts & Sciences,1.0
+2025-12,E154,D6,Research,1.0
+2025-12,E155,D3,Student Affairs,1.0
+2025-12,E156,D2,Engineering,1.0
+2025-12,E157,D3,Student Affairs,0.75
+2025-12,E158,D2,Engineering,1.0
+2025-12,E159,D2,Engineering,0.75
+2025-12,E160,D3,Student Affairs,0.5
+2025-12,E161,D3,Student Affairs,1.0
+2025-12,E162,D1,Arts & Sciences,0.75
+2025-12,E163,D3,Student Affairs,0.5
+2025-12,E164,D5,Finance,1.0
+2025-12,E165,D5,Finance,1.0
+2025-12,E166,D5,Finance,0.75
+2025-12,E167,D4,Libraries,0.5
+2025-12,E168,D2,Engineering,0.5
+2025-12,E169,D1,Arts & Sciences,1.0
+2025-12,E170,D4,Libraries,1.0
+2025-12,E171,D5,Finance,1.0
+2025-12,E172,D2,Engineering,1.0
+2025-12,E173,D6,Research,0.5
+2025-12,E174,D2,Engineering,1.0
+2025-12,E175,D6,Research,0.5
+2025-12,E176,D3,Student Affairs,1.0
+2025-12,E177,D4,Libraries,1.0
+2025-12,E178,D1,Arts & Sciences,0.5
+2025-12,E179,D4,Libraries,1.0
+2025-12,E180,D5,Finance,1.0
+2025-12,E181,D5,Finance,1.0
+2025-12,E182,D3,Student Affairs,1.0
+2025-12,E183,D1,Arts & Sciences,1.0
+2025-12,E184,D2,Engineering,0.5
+2025-12,E185,D4,Libraries,1.0
+2025-12,E186,D6,Research,0.5
+2025-12,E187,D2,Engineering,1.0
+2025-12,E188,D2,Engineering,0.5
+2025-12,E189,D4,Libraries,1.0
+2025-12,E190,D3,Student Affairs,1.0
+2025-12,E191,D1,Arts & Sciences,1.0
+2025-12,E192,D3,Student Affairs,1.0
+2025-12,E193,D4,Libraries,0.5
+2025-12,E194,D1,Arts & Sciences,0.5
+2025-12,E195,D1,Arts & Sciences,1.0
+2025-12,E196,D1,Arts & Sciences,1.0
+2025-12,E197,D1,Arts & Sciences,1.0
+2025-12,E198,D1,Arts & Sciences,1.0
+2025-12,E199,D2,Engineering,0.75
+2025-12,E200,D4,Libraries,1.0
+2025-12,E201,D2,Engineering,1.0
+2025-12,E202,D3,Student Affairs,1.0
+2025-12,E203,D1,Arts & Sciences,0.5
+2025-12,E204,D1,Arts & Sciences,1.0
+2025-12,E205,D3,Student Affairs,1.0
+2025-12,E206,D6,Research,1.0
+2025-12,E207,D1,Arts & Sciences,0.5
+2025-12,E208,D6,Research,1.0
+2025-12,E209,D5,Finance,1.0
+2025-12,E210,D1,Arts & Sciences,0.5
+2025-12,E211,D1,Arts & Sciences,1.0
+2025-12,E212,D6,Research,1.0
+2025-12,E213,D1,Arts & Sciences,1.0
+2025-12,E214,D1,Arts & Sciences,1.0
+2025-12,E215,D6,Research,1.0
+2025-12,E216,D2,Engineering,1.0
+2025-12,E217,D6,Research,1.0
+2025-12,E218,D5,Finance,1.0
+2025-12,E219,D2,Engineering,1.0
+2025-12,E220,D4,Libraries,1.0
+2025-12,E221,D4,Libraries,1.0
+2025-12,E222,D6,Research,1.0
+2025-12,E223,D2,Engineering,0.75
+2025-12,E224,D4,Libraries,1.0
+2025-12,E225,D1,Arts & Sciences,1.0
+2025-12,E226,D4,Libraries,0.75
+2025-12,E227,D2,Engineering,0.5
+2025-12,E228,D1,Arts & Sciences,1.0
+2025-12,E229,D2,Engineering,1.0
+2025-12,E230,D5,Finance,0.5
+2025-12,E231,D1,Arts & Sciences,1.0
+2025-12,E232,D2,Engineering,1.0
+2025-12,E233,D1,Arts & Sciences,1.0
+2025-12,E234,D6,Research,1.0
+2025-12,E235,D6,Research,1.0
+2025-12,E236,D3,Student Affairs,1.0
+2025-12,E237,D4,Libraries,0.75
+2025-12,E238,D2,Engineering,1.0
+2025-12,E239,D1,Arts & Sciences,1.0
+2025-12,E240,D2,Engineering,0.75

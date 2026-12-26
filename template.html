@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workforce overview • Campus HR</title><style>/*STYLE*/</style></head>
+<body>
+<header><div class="wrap"><b><svg viewBox="0 0 34 30" width="30" aria-hidden="true"><path fill="currentColor" d="M1 8L17 0 33 8v2H1zm3 5h4v11H4zm11 0h4v11h-4zm11 0h4v11h-4zM1 26h32v3H1z"/></svg>Campus HR</b><span>Workforce analytics</span><small>Synthetic data &nbsp; / &nbsp; 2025</small></div></header>
+<main class="wrap"><section class="top"><h1>Workforce overview</h1>
+<div class="filters"><label>Department<select id="dept"><option value="">All departments</option></select></label>
+<label>Through<select id="month"></select></label><button id="export">↓ &nbsp; Export CSV</button></div></section>
+<div id="cards" aria-live="polite"></div>
+<section class="plots">
+<article><div class="row"><h2>Workforce trend</h2><select id="measure" aria-label="Trend metric"><option value="closing">Headcount</option><option value="fte">FTE</option><option value="turnover_pct">Turnover %</option></select></div>
+<div id="chart"></div></article>
+<article><h2>Headcount reconciliation</h2><div id="bridge"></div></article>
+</section>
+<article class="detail"><div class="row"><h2 id="title"></h2><span id="status"></span></div>
+<div class="scroll"><table><thead><tr><th>Department</th><th>Opening</th><th>Hires</th><th>Exits</th><th>In</th><th>Out</th><th>Closing</th><th>FTE</th><th>Turnover</th><th>Gap</th></tr></thead><tbody></tbody></table></div></article>
+<footer>Month-end counts · Turnover = separations ÷ average opening and closing headcount. Transfers stay within the university. CSV includes all months through the selected period.</footer>
+</main><script id="records" type="application/json">/*DATA*/</script><script>/*APP*/</script></body></html>
