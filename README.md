@@ -2,6 +2,8 @@
 
 A self-contained HR report built with Python, SQL and JavaScript. The question behind the report is whether growth reflects hiring or movement between departments. In this synthetic 2025 cohort, 48 hires and 24 separations took university headcount from 192 to 216. Another 24 employees changed departments without changing campus headcount.
 
+![Workforce dashboard showing the December reconciliation](preview.png)
+
 ## Run
 
 Use Python 3.9+ with SQLite. The included `demo.csv` is the unmodified export from the [HR warehouse](https://github.com/rithwik-d/hr-data-warehouse).
